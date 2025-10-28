@@ -2,7 +2,7 @@
 
 > **Status:** Basis-Anleitung (enthalten: Installation, Steuerung, Fehlerbehebung).\
 > **Verantwortlich:** Bernhard Wallenfels\
-> **Zuletzt aktualisiert:** 2025-09-16
+> **Zuletzt aktualisiert:** 2025-10-28
 
 ## 1. Kurze Einführung
 
