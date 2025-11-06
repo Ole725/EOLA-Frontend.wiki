@@ -1,3 +1,6 @@
+---
+title: Technik und Nutzung.md
+---
 # 06 – Technik & Nutzung
 
 ## ⚙️ Überblick
