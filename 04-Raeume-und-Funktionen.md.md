@@ -1,3 +1,6 @@
+---
+title: Raeume und Funktionen.md
+---
 # :construction_site: 04 – Räume & Funktionen
 
 > **Ziel:** Diese Seite beschreibt die verfügbaren Räume, ihre Funktionen und Einsatzmöglichkeiten in EOLA – vom Foyer über Seminarräume bis zu individuellen Lerninseln.\
