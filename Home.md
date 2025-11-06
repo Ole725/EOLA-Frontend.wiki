@@ -11,14 +11,14 @@
 Es ist eine **3D-Multiplayer-Lernumgebung** für Lehramtsstudierende, Lehrende und Forschende der Bergischen Universität Wuppertal.\
 Das Ziel ist es, digitale Lehre, Zusammenarbeit und Forschung in immersiven, interaktiven Räumen zu ermöglichen.
 
-EOLA wurde im Rahmen des **CoLaB – Collaboration Lab der School of Education** entwickelt.
+EOLA wurde im Rahmen des Projekts **CoLaB (EhLSa Q1)** entwickelt.
 
 ---
 
 ## :dart: Ziel des Wikis
 
-Dieses Wiki dient als **zentrale Dokumentation** des Projekts EOLA.\
-Es soll dir helfen:
+<span dir="">Dieses Wiki dient als **Übersicht** des Projekts EOLA.\
+Es soll dir helfen:</span>
 
 - das Projekt zu verstehen,
 - EOLA in der Lehre einzusetzen,
@@ -55,5 +55,5 @@ oder eröffne ein Issue im Git-Repository.
 
 ## :compass: Nächster Schritt
 
-:arrow_right: **Weiter zu **[**02 – Anleitung / Einstieg**](./02-Anleitung.md)\
+:arrow_right: \*\*Weiter zu \*\*[**02 – Anleitung / Einstieg**](./02-Anleitung.md)\
 Dort erfährst du, wie du EOLA installierst, startest und dich im Raum bewegst.
