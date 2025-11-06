@@ -1,6 +1,7 @@
 ---
-title: Einsatz in der Lehre.md
+title: 03 Einsatz in der Lehre.md
 ---
+
 # :mortar_board: 03 – Einsatz in der Lehre
 
 > **Ziel:** Diese Seite zeigt, wie EOLA in Lehrveranstaltungen und Lernkontexten eingesetzt werden kann – mit konkreten Beispielen, Ideen und Tipps für Lehrende.\
