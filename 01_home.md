@@ -1,6 +1,7 @@
 ---
-title: 00_home
+title: Home
 ---
+
 # EOLA — Ein 3D-Multiplayer-Raum für Lehramtsstudierende
 
 > **Status:** Informationsseite (Start).  
