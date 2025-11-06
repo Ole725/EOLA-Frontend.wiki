@@ -1,3 +1,6 @@
+---
+title: Anleitung.md
+---
 # :puzzle_piece: 02 – Anleitung / Einstieg
 
 > **Ziel:** Diese Seite hilft dir, EOLA herunterzuladen, zu starten und dich in der Umgebung zurechtzufinden.\
