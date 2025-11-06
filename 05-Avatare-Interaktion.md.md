@@ -1,3 +1,6 @@
+---
+title: Avatare Interaktion.md
+---
 # 05 – Avatare & Interaktion
 
 ## 🧍 Überblick
