@@ -1,6 +1,7 @@
 ---
 title: Raeume und Funktionen.md
 ---
+
 # :construction_site: 04 – Räume & Funktionen
 
 > **Ziel:** Diese Seite beschreibt die verfügbaren Räume, ihre Funktionen und Einsatzmöglichkeiten in EOLA – vom Foyer über Seminarräume bis zu individuellen Lerninseln.\
@@ -116,5 +117,5 @@ Sie ermöglichen:
 
 ## :compass: Nächster Schritt
 
-:arrow_right: Weiter zu [**05 – Technische Grundlagen**](./05-Technische-Grundlagen.md)\
+:arrow_right: Weiter zu [Avatare & Interaktion](./05-Avatare-Interaktion.md)\
 Hier wird erklärt, wie EOLA aufgebaut ist, welche Engine und Netzwerkarchitektur verwendet wird und wie neue Inhalte integriert werden können.
