@@ -1,6 +1,7 @@
 ---
 title: Avatare Interaktion.md
 ---
+
 # 05 – Avatare & Interaktion
 
 ## 🧍 Überblick
@@ -92,5 +93,3 @@ EOLA versteht Interaktion nicht nur als funktionales, sondern als **pädagogisch
 ⬅ Zurück zu [04 – Räume & Funktionen](./04-Raeume-und-Funktionen.md)
 
 ---
-
-*Erstellt für das EOLA-Projekt Wiki · © Universität Augsburg · Erstellt mit Unterstützung von OpenAI ChatGPT 5*
