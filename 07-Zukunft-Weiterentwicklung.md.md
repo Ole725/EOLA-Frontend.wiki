@@ -1,3 +1,6 @@
+---
+title: Zukunft Weiterentwicklung.md
+---
 # 07 – Zukunft & Weiterentwicklung
 
 ## 🚀 Überblick
