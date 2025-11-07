@@ -11,6 +11,7 @@ title: Support und Kontakt.md
 
 
 
+
 # 09 – Support & Kontakt
 
 ## ☎️ Überblick
@@ -84,8 +85,8 @@ Wir freuen uns über:
 
 Bleibe über die Weiterentwicklung von EOLA informiert:
 
-🔗 [Website EOLA](https://www.eola.uni-wuppertal.de)  
-🔗 [Projekt EhLSa](https://www.ehlsa.uni-wuppertal.de)  
+🔗 [Website EOLA](https://soe.uni-wuppertal.de/de/studium/eola/)  
+🔗 [Projekt EhLSa](https://ehlsa.uni-wuppertal.de)  
 🔗 [Stiftung Innovation in der Hochschullehre](https://stiftung-hochschullehre.de)
 
 ---
@@ -95,11 +96,6 @@ Bleibe über die Weiterentwicklung von EOLA informiert:
 **EOLA – Virtueller Erlebnisort Lehramt**  
 Ein Projekt der **Bergischen Universität Wuppertal**  
 unterstützt durch die **Stiftung Innovation in der Hochschullehre**.
-
-Weitere rechtliche Informationen findest du auf:  
-👉 [https://www.eola.uni-wuppertal.de/impressum](https://www.eola.uni-wuppertal.de/impressum)  
-👉 [https://www.eola.uni-wuppertal.de/datenschutz](https://www.eola.uni-wuppertal.de/datenschutz)
-
 ---
 
 ## 🔗 Zurück zum Start
