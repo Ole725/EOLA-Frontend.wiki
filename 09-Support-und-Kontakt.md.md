@@ -6,6 +6,7 @@ title: Support und Kontakt.md
 
 
 
+
 # 09 – Support & Kontakt
 
 ## ☎️ Überblick
@@ -99,6 +100,6 @@ Weitere rechtliche Informationen findest du auf:
 
 ## 🔗 Zurück zum Start
 
-⬅ Zurück zur Startseite [Home](./01_Home.md)
+⬅ Zurück zur Startseite [Home](./01-Home.md)
 
 ---
