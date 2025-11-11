@@ -1,7 +1,6 @@
 ---
 title: Danke und Lizenzen.md
 ---
-
 # 08 – Danke & Lizenzen
 
 ## 💖 Dank & Anerkennung
@@ -76,7 +75,8 @@ Sophia Gavryushina · Bernhard Wallenfels
 ---
 
 ### 🧍 Avatare
-- Avatare erstellt mit **Ready Player Me**
+- Avatare erstellt mit **Ready Player Me**  
+  *(Avatar-Login über „Sign in with Ready Player Me“, danach individuelle Anpassung und Rückkehr ins Spiel.)*
 
 ---
 
@@ -92,34 +92,28 @@ Sophia Gavryushina · Bernhard Wallenfels
 #### Poster im Planspielraum
 
 **Englischraum:**  
-- *Flag of the United Kingdom*  
-  Autor: *Unknown author* – Lizenz: *Public Domain (Gemeinfrei)*  
-  [Link](https://en.wikipedia.org/wiki/File:Flag_of_the_United_Kingdom.svg?uselang=en#License)  
-- *Flag of the United States (DDD-F-416E specifications)*  
-  Autoren: *Dbenbenn, Zscout370, Jacobolus, Indolences, Technion* – Lizenz: *Gemeinfrei*  
+- *Flag of the United Kingdom* – Autor: Unbekannt – Lizenz: Public Domain  
+  [Link](https://en.wikipedia.org/wiki/File:Flag_of_the_United_Kingdom.svg)  
+- *Flag of the United States (DDD-F-416E specifications)* – Autoren: Dbenbenn et al. – Lizenz: Public Domain  
   [Link](https://de.wikipedia.org/wiki/Flagge_der_Vereinigten_Staaten#/media/Datei:Flag_of_the_United_States_(DDD-F-416E_specifications).svg)
 
 **Erdkunderaum:**  
-- *Karte der Welt (TUBS)*  
-  Autor: *TUBS* – Lizenz: *CC-BY-SA 3.0*  
+- *Karte der Welt (TUBS)* – Lizenz: CC-BY-SA 3.0  
   [Link](https://commons.wikimedia.org/w/index.php?curid=22345141)
 
 **Geschichtsraum:**  
 - *HMW AB 2251.1: Schulwandbild „Die Teilung Deutschlands“*  
-  Autor: *Mitte Museum / Bezirksamt Mitte von Berlin* – Lizenz: *CC0*  
-  Permalink: [museum-digital.de/object/1484665](https://nat.museum-digital.de/object/1484665)  
-  <cite class="h-cite"><a class="u-url p-name" href="https://nat.museum-digital.de/object/1484665">"HMW AB 2251.1: Schulwandbild „Die Teilung Deutschlands“"</a>, <time class="dt-published">2025-09-29 13:13:59</time> (CC0 © <span class="p-author h-card">Mitte Museum/Bezirksamt Mitte von Berlin</span>, abgerufen am: <time>2025-10-20</time>)</cite>
+  Autor: *Mitte Museum / Bezirksamt Mitte von Berlin* – Lizenz: CC0  
+  [Link](https://nat.museum-digital.de/object/1484665)
 
 **Musikraum:**  
-- *Notenwerte.jpg*  
-  Autor: *Hondali* – Lizenz: *CC BY-SA 4.0*  
+- *Notenwerte.jpg* – Autor: Hondali – Lizenz: CC BY-SA 4.0  
   [Link](https://de.wikipedia.org/wiki/Note_(Musik)#/media/Datei:Notenwerte.jpg)  
-- *Parts_of_a_musical_note.svg*  
-  Autor: *F l a n k e r* – Lizenz: *Gemeinfrei*  
+- *Parts_of_a_musical_note.svg* – Autor: F l a n k e r – Lizenz: Public Domain  
   [Link](https://de.wikipedia.org/wiki/Note_(Musik)#/media/Datei:Parts_of_a_musical_note.svg)
 
 **Spanischraum:**  
-- *Puns Poster* Alexandra Katsnelson CC-BY
+- *Puns Poster* – Alexandra Katsnelson (CC-BY)
 
 ---
 
@@ -154,21 +148,29 @@ Sophia Gavryushina · Bernhard Wallenfels
 
 ### 🔊 Sounds
 
-- Sound Effect by [u_l36yarkevq](https://pixabay.com/de/users/u_l36yarkevq-44329532/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=220833) – via [Pixabay Sound Effects](https://pixabay.com/sound-effects//?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=220833)  
-- Sound Effect by [freesound_community](https://pixabay.com/de/users/freesound_community-46691455/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=59946) – via [Pixabay Sound Effects](https://pixabay.com/sound-effects//?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=59946)
+- Sound Effect by [u_l36yarkevq](https://pixabay.com/de/users/u_l36yarkevq-44329532/) – via [Pixabay Sound Effects](https://pixabay.com/sound-effects/)  
+- Sound Effect by [freesound_community](https://pixabay.com/de/users/freesound_community-46691455/) – via [Pixabay Sound Effects](https://pixabay.com/sound-effects/)
 
 ---
 
-### 🪵 Texturen *(Platzhalter)*
+### 🪵 Texturen
 
-Hier werden noch die **Quellen und Lizenzen der verwendeten Texturen** ergänzt.  
-*(Hinweis: Nachzutragen durch Bernhard Wallenfels – ggf. CC0 / CC-BY-Angaben prüfen.)*
+| Textur | Autor*in | Lizenz / Quelle |
+|----------|-----------|----------------|
+| Gras | Bernhard Wallenfels | CC0 (tbd) |
+| Beton | Bernhard Wallenfels | CC0 (tbd) |
+| Holzboden | Bernhard Wallenfels | CC0 (tbd) |
+| Steinboden | Bernhard Wallenfels | CC0 (tbd) |
+| Dunkles Holz | Bernhard Wallenfels | CC0 (tbd) |
+| Weitere Texturen | Bernhard Wallenfels | CC0 / CC-BY (tbd) |
+
+*(Hinweis: Quellen und Lizenzen der Texturen werden abschließend von Bernhard Wallenfels überprüft und nachgetragen.)*
 
 ---
 
 ## 🪪 Lizenz & Weitergabe
 
-EOLA steht unter der **MIT-Lizenz**, das heißt:  
+EOLA steht unter der **MIT-Lizenz**.  
 Die Software darf genutzt, verändert und weitergegeben werden, solange die Lizenzinformationen erhalten bleiben.
 
 ### Lizenzlinks
