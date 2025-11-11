@@ -5,116 +5,87 @@ title: Zukunft Weiterentwicklung.md
 
 ## 🚀 Überblick
 
-**EOLA – Virtueller Erlebnisort Lehramt** ist ein stetig wachsendes Projekt, das kontinuierlich weiterentwickelt wird, um neue Technologien, Lehrmethoden und Nutzerbedürfnisse zu integrieren.  
-Ziel ist es, die Lernumgebung langfristig als **offene, flexible und inklusive Plattform** für Hochschullehre, Fortbildung und kollaboratives Lernen zu etablieren.  
+**EOLA – Virtueller Erlebnisort Lehramt** wurde im Rahmen des Projekts **CoLaB (EhLSa Q1)** an der Bergischen Universität Wuppertal entwickelt.  
+Das Projekt wird Ende 2025 abgeschlossen.  
+EOLA bleibt jedoch auch nach Projektende **weiter nutzbar** und kann von Lehrenden und Studierenden der Universität für Lehrveranstaltungen, Erprobungen und Forschung eingesetzt werden.
 
-Die folgenden Entwicklungsfelder beschreiben zentrale Zukunftsrichtungen, an denen das EOLA-Team arbeitet.
-
----
-
-## 📱 1. EOLA Mobile – Nutzung auf Smartphones & Tablets
-
-Die mobile Erweiterung von EOLA ermöglicht Studierenden und Lehrenden einen ortsunabhängigen Zugriff auf die Lernräume.  
-Dies unterstützt flexible Lehrformen wie Blended Learning, Microlearning oder asynchrone Zusammenarbeit.
-
-### Ziele
-- Optimierung der Steuerung für Touchscreens (virtueller Joystick, Gestensteuerung)  
-- Anpassung der Benutzeroberfläche (HUD, Menü, Chat) an kleine Displays  
-- Performanceoptimierung für mobile Hardware  
-
-### Technische Maßnahmen
-- Build-Unterstützung für Android, iOS, Windows-Tablets und ChromeOS  
-- Nutzung der **Universal Render Pipeline (URP)** für bessere Performance  
-- Dynamische Auflösung & Texturkompression  
-- Implementierung eines skalierbaren UI-Systems (Canvas Scaler, adaptive Layouts)
-
-### Status
-✅ Konzept abgeschlossen  
-🧩 Umsetzung in Pilotphase (Prototyp für Android in Entwicklung)  
+Dieses Kapitel beschreibt, welche Weiterentwicklungen im Verlauf des Projekts erprobt wurden, und welche Potenziale EOLA für zukünftige Forschung und Lehranwendungen bietet.
 
 ---
 
-## 🥽 2. EOLA VR – Virtuelle Realität für immersive Lehre
+## 🥽 1. Virtuelle Realität (VR)
 
-Mit der Unterstützung von **Meta Quest** und **Pico VR-Systemen** soll EOLA zu einem vollständig immersiven Lernraum erweitert werden.  
-Ziel ist es, eine realitätsnahe Interaktion zu ermöglichen, bei der Studierende und Lehrkräfte gemeinsam in einer virtuellen Umgebung lehren, lernen und forschen können.
+Während der Entwicklungsphase wurde der mögliche Einsatz von **VR-Technologie** erprobt.  
+Ziel war es, immersive Lehr- und Lernszenarien zu untersuchen und Erfahrungen mit VR-Systemen wie der **Meta Quest** zu sammeln.
 
-### Schwerpunkte
-- Integration von **OpenXR** für plattformübergreifende VR-Unterstützung  
-- Entwicklung einer **dynamischen UI-Anpassung** für VR-Interaktion (Floating Panels, Handmenüs)  
-- Adaptive Steuerung: Tastatur/Maus, VR-Controller, Direct Touch  
-- Performance-Optimierung für Standalone-Headsets (60–72 FPS, Foveated Rendering)
+### Erprobte Ansätze
+- Nutzung von **OpenXR** zur plattformübergreifenden VR-Unterstützung  
+- Erste Tests von Interaktionselementen (Floating Menüs, Blicksteuerung, Handtracking)  
+- Evaluierung der Nutzererfahrung in immersiven Lernräumen  
 
-### Beispielhafte Szenarien
-- Lehrveranstaltungen in immersiven Seminarräumen  
-- Präsentationen und Diskussionen im 3D-Umfeld  
-- Gruppenarbeit mit räumlicher Nähe und natürlicher Interaktion  
+### Erkenntnisse
+- VR kann soziale Präsenz und Immersion in Lehrsituationen deutlich steigern  
+- Die technische Komplexität (Hardware, Setup, Performance) ist jedoch noch hoch  
+- Zukünftige Forschung kann hier anknüpfen, um VR-basierte Hochschullehre weiterzuentwickeln  
 
-### Status
-🧩 Prototyp-Phase mit Meta Quest 3  
-🔬 Evaluation im Hochschulkontext geplant  
+---
+
+## 📱 2. Mobile Nutzung
+
+Parallel zur Desktop-Version wurde der Aufbau einer **mobilen Version von EOLA** konzipiert.  
+Diese sollte den Zugriff über **Smartphones und Tablets** ermöglichen und asynchrones Lernen unterstützen.
+
+### Entwicklungsstand
+- Konzeptionelle Grundlagen und UI-Prototyp erstellt  
+- Steuerungs- und Performancekonzepte für mobile Geräte getestet  
+- Umsetzung über Unity URP vorbereitet, jedoch nicht produktiv umgesetzt  
+
+### Perspektive
+Auch wenn keine aktive Weiterentwicklung erfolgt, bietet das bestehende Konzept eine Grundlage für mögliche Folgeprojekte oder studentische Forschungsarbeiten im Bereich mobiler Lernräume.
 
 ---
 
 ## 🧏 3. Barrierefreiheit & Inklusion
 
-Ein zentraler Entwicklungsfokus ist die **Barrierefreiheit**.  
-EOLA soll unabhängig von individuellen Einschränkungen nutzbar sein – gemäß den Prinzipien von **Design for All** und **digitaler Inklusion**.
+Ein besonderer Fokus lag in der Projektlaufzeit auf der **Zugänglichkeit von Lernräumen** und der **Gestaltung inklusiver digitaler Umgebungen**.
 
-### Maßnahmen
-- Anpassbare UI-Elemente (Schriftgröße, Farbkontraste, Layouts)  
-- Unterstützung von Screenreadern und Text-to-Speech (TTS)  
-- Untertitelung des Voice-Chats durch Speech-to-Text  
-- Kompatibilität mit alternativen Eingabegeräten (z. B. Xbox Adaptive Controller)  
-- Optionen zur kognitiven Entlastung: vereinfachte Sprache, reduzierte UI-Elemente  
+### Maßnahmen im Projekt
+- Test von UI-Anpassungen (z. B. größere Schrift, kontrastreiche Darstellung)  
+- Konzeption für Screenreader-Integration und einfache Sprache  
+- Diskussion von Steuerungsoptionen mit alternativen Eingabegeräten  
 
-### Standards & Tools
-- Orientierung an **WCAG 2.1** und den **Microsoft Game Accessibility Guidelines**  
-- Nutzung der Unity Accessibility Tools (Simulation, Input-System, TTS-Integration)  
-
-### Status
-✅ Konzept erstellt  
-🧩 Technische Integration in Vorbereitung  
-🤝 Kooperation mit inklusiven Bildungsprojekten geplant  
+### Bedeutung für die Zukunft
+Die Ansätze zeigen, wie 3D-Lernräume inklusiver gestaltet werden können.  
+Sie dienen als Grundlage für zukünftige Forschung zu **Barrierefreiheit in immersiven Lernumgebungen**.
 
 ---
 
-## 🧠 4. Pädagogische & Didaktische Weiterentwicklung
+## 🧠 4. Pädagogische & Didaktische Erkenntnisse
 
-Parallel zur technischen Entwicklung wird EOLA auch **didaktisch** weitergedacht.  
-Ziel ist eine enge Verzahnung von **Technologie, Lehrforschung und Medienpädagogik**.
+Im Projektverlauf wurden verschiedene didaktische Szenarien in EOLA erprobt.  
+Dazu gehörten **kooperative Lehrveranstaltungen**, **Planspiele** und **praktische Erprobungen im Lehramtsstudium**.
 
 ### Schwerpunkte
-- Integration von **Game-Based Learning-Ansätzen**  
 - Analyse der **sozialen Präsenz und Interaktion** in virtuellen Lernräumen  
-- Entwicklung von **Lernszenarien** für spezifische Fächer und Schulformen  
-- Einbindung von **KI-gestützten Feedback-Tools** und automatisierten Moderationshilfen  
+- Erprobung von **Game-Based-Learning-Ansätzen**  
+- Untersuchung der **pädagogischen Potenziale virtueller Lehr-Settings**  
+
+Diese Erfahrungen bilden die Grundlage für weitere Forschung im Bereich **digitaler Hochschullehre** und **immersiver Lernräume**.
 
 ---
 
-## 🧩 5. Forschungs- & Entwicklungsprojekte
+## 🔬 5. Forschungs- & Folgeperspektiven
 
-EOLA wird laufend im Rahmen von Forschungsprojekten weiterentwickelt.  
-Die offene Struktur ermöglicht Kooperationen mit weiteren Hochschulen, Bildungseinrichtungen und externen Partnern.
+Auch wenn EOLA als Entwicklungsprojekt abgeschlossen ist, bleibt die Plattform als Forschungs- und Testumgebung bestehen.  
+Sie kann künftig als Basis für neue Projekte, Abschlussarbeiten oder Kooperationen dienen.
 
-### Aktuelle und geplante Themen
-- EOLA VR – immersive Lehre mit Meta Quest  
-- EOLA Mobile – barrierearme Nutzung für Smartphones und Tablets  
-- EOLA AI – KI-gestützte Unterstützung in Lehrveranstaltungen  
-- EOLA Social – Analyse sozialer Dynamiken in virtuellen Lernräumen  
-- EOLA Hub – universitätsübergreifende Serverstruktur  
+### Mögliche Schwerpunkte für Folgearbeiten
+- **VR- und XR-Integration** für immersive Lehrmethoden  
+- **Barrierearme Gestaltung** von 3D-Lernräumen  
+- **Analyse sozialer Dynamiken** und Gruppeninteraktion in virtuellen Umgebungen  
+- **KI-gestützte Unterstützungssysteme** in Lernräumen  
 
----
-
-## 🛠️ 6. Entwicklungs-Roadmap (Ausblick)
-
-| Phase | Zeitraum | Schwerpunkt |
-|:------|:----------|:------------|
-| **Phase 1** | 2024–2025 | Optimierung der Desktop-Version, Stabilisierung der Serverinfrastruktur |
-| **Phase 2** | 2025 | Mobile- & Tablet-Version (Android, iOS, Windows) |
-| **Phase 3** | 2026 | Integration von VR (Meta Quest, Pico) |
-| **Phase 4** | 2026–2027 | Barrierefreiheit & inklusive Features |
-| **Phase 5** | 2027+ | KI-Integration, Adaptive Lernräume, internationale Kooperationen |
+EOLA steht somit weiterhin als **offene und nachhaltige Lernumgebung** zur Verfügung, die auch über das Projektende hinaus genutzt und erforscht werden kann.
 
 ---
 
