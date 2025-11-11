@@ -3,6 +3,7 @@ title: Einsatz in der Lehre.md
 ---
 
 
+
 # :mortar_board: 03 – Einsatz in der Lehre
 
 > **Ziel:** Diese Seite zeigt, wie EOLA in Lehrveranstaltungen und Lernkontexten eingesetzt werden kann – mit konkreten Beispielen, Ideen und Tipps für Lehrende.\
@@ -17,7 +18,7 @@ Im Mittelpunkt steht die Frage:
 
 > Wie kann räumliche, soziale und visuelle Präsenz zu einer intensiveren Lernerfahrung beitragen?
 
-EOLA bietet Lehrenden und Studierenden eine Plattform, um **realitätsnahe, kollaborative Lernprozesse** in 3D-Umgebungen zu gestalten.
+EOLA bietet Lehrenden und Studierenden eine Plattform, um **realitätsnahe, kollaborative Lernprozesse** in 3D-Umgebungen zu nutzen.
 
 ---
 
