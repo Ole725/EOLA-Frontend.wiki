@@ -1,133 +1,144 @@
 ---
 title: Anleitung.md
 ---
-
 # :puzzle_piece: 02 – Anleitung / Einstieg
 
-> **Ziel:** Diese Seite hilft dir, EOLA herunterzuladen, zu starten und dich in der Umgebung zurechtzufinden.\
+> **Ziel:** Einstieg in EOLA – Installation, Anmeldung und grundlegende Nutzung.  
 > **Stand:** November 2025
 
 ---
 
-## :rocket: Was ist EOLA?
+## :rocket: Kurzüberblick
 
-**EOLA – Virtueller Entdeckungsort Lehramt** ist eine **dreidimensionale, interaktive Lernumgebung** für Lehramtsstudierende und Lehrende.\
-Das Projekt wird vom **CoLaB (Community LehrerInnebildung)** an der **Bergischen Universität Wuppertal** entwickelt.
-
-Mit EOLA kannst du dich mit anderen Lehramtsstudierenden austauschen, virtuelle Räume erkunden, Materialien präsentieren und gemeinsam Ideen entwickeln.
+**EOLA – Virtueller Entdeckungsort Lehramt** war eine **3D-Multiplayer-Lernumgebung**, entwickelt im Rahmen des Projekts **CoLaB (EhLSa Q1)** an der **Bergischen Universität Wuppertal**.  
+Die Anwendung diente Lehramtsstudierenden und Lehrenden als virtueller Ort, um Lehrsituationen zu erkunden, Materialien zu teilen und sich auszutauschen.
 
 ---
 
-## :floppy_disk: Installation
+## :floppy_disk: Installation und Start
 
-### :brick: Voraussetzungen
+Da EOLA während der Entwicklungsphase noch nicht als signierte Anwendung registriert war, muss die Ausführung unter **Windows** und **macOS** manuell bestätigt werden.
 
-| Komponente | Empfehlung |
-|------------|------------|
-| Betriebssystem | Windows 10/11 (64 Bit) |
-| Prozessor | Quad-Core ab 2.5 GHz |
-| Arbeitsspeicher | Mind. 8 GB RAM |
-| Grafikkarte | DirectX 11-kompatibel |
-| Internetverbindung | Stabile Verbindung (WLAN oder LAN) |
+### 🪟 Windows
 
-> :bulb: EOLA wird mit der **Unity Engine** entwickelt. Für den Start benötigst du **keine separate Engine-Installation**.
+1. Lade die aktuelle Version als ZIP-Datei herunter.  
+   *(z. B. über Sciebo-Link: https://uni-wuppertal.sciebo.de/s/xobhppKv0JIjcxU)*  
+2. Entpacke die ZIP-Datei vollständig.  
+3. Öffne den entpackten Ordner und starte die Datei **`EOLA.exe`**.  
+4. Wenn die Windows-Sicherheitsmeldung „Der Computer wurde durch Windows geschützt“ erscheint:  
+   - Klicke auf **„Weitere Informationen“**  
+   - Danach auf **„Trotzdem ausführen“**  
+5. Sollte Windows SmartScreen den Start weiterhin blockieren, kann EOLA manuell zugelassen werden:  
+   - Rechtsklick auf `EOLA.exe` → **Eigenschaften** → Häkchen bei *„Zulassen“* setzen → Übernehmen.  
+6. Beim ersten Start kann es zu einer kurzen Ladezeit kommen, da EOLA benötigte Dateien lokal einrichtet.
 
----
+### 🍎 macOS
 
-### :arrow_down_small: Download
-
-Die aktuelle Version von EOLA steht unter folgendem Link bereit:
-
-:point_right: [**Download (Sciebo-Link einfügen)**](https://...)
-
-1. Lade die ZIP-Datei herunter.
-2. Entpacke den Ordner an einem beliebigen Ort (z. B. „Dokumente\\EOLA“).
-3. Starte die Datei **EOLA.exe**.
-4. Beim ersten Start kann Windows nach einer Berechtigung fragen → bitte zulassen.
-
----
-
-## :bust_in_silhouette: Anmeldung & Login
-
-Beim Start erscheint das **Login-Fenster**.
-
-- **Benutzername:** frei wählbar (z. B. dein Vorname oder Nickname)
-- **Raumauswahl:** Standardraum („Hauptlobby“) wird automatisch geladen
-- **Gastzugang:** Kein Passwort erforderlich
-
-> :bulb: Lehrende erhalten bei Bedarf **Admin-Zugangsdaten**, um eigene Sessions zu verwalten oder Räume zu konfigurieren.
+1. Lade ebenfalls die aktuelle Version (ZIP) herunter und entpacke sie.  
+2. Ziehe den EOLA-Ordner in den Programme-Ordner oder auf den Desktop.  
+3. Beim ersten Start (Doppelklick auf EOLA):  
+   - macOS zeigt die Meldung:  
+     „EOLA kann nicht geöffnet werden, da der Entwickler nicht verifiziert werden kann.“  
+   - Öffne dann:  
+     **Systemeinstellungen → Sicherheit → Allgemein → Trotzdem öffnen**  
+4. Bestätige anschließend erneut mit **„Öffnen“**.  
+5. Nach dieser ersten Freigabe kann EOLA künftig ohne erneute Bestätigung gestartet werden.
 
 ---
 
-## :joystick: Steuerung & Bewegung
+## :bust_in_silhouette: Registrierung und Anmeldung
 
-### Bewegung
+Beim ersten Start erscheint das **Login-Fenster**.
+
+1. **Registrieren:**  
+   - Klicke auf **„Registrieren“** und lege ein Benutzerkonto mit E-Mail und Passwort an.  
+   - Nach erfolgreicher Registrierung kannst du dich direkt anmelden.  
+
+2. **Anmelden:**  
+   - Beim nächsten Start genügt der Login mit den gespeicherten Zugangsdaten.  
+   - EOLA speichert diese lokal verschlüsselt; bei Bedarf kannst du dich im Menü ausloggen.
+
+---
+
+## :joystick: Steuerung (Desktop)
 
 | Aktion | Taste |
-|--------|-------|
-| Laufen | **W**, **A**, **S**, **D** |
-| Springen | **Leertaste** |
-| Kamera drehen | **Rechte Maustaste** gedrückt halten + Maus bewegen |
-| Interagieren | **E** |
-| Menü öffnen | **Esc** |
+|:---|:---|
+| Bewegen | `W` / `A` / `S` / `D` oder Pfeiltasten |
+| Kamera drehen | Rechte Maustaste gedrückt halten + Maus bewegen |
+| Interaktion | Linke Maustaste (wenn Hand-Icon sichtbar) |
+| Chat öffnen | `Enter` |
+| Menü öffnen / schließen | `Esc` |
+| Sprinten | `Shift` |
+| Kamera-Ansicht wechseln | Mausrad |
+| Mikrofon Push-to-Talk | Leertaste |
+| Hilfemenü öffnen | `?` oben links |
 
 ---
 
-### Kommunikation
+## :sparkles: Zentrale Funktionen
 
-EOLA unterstützt **Voice-Chat** und **Text-Chat**:
+- **Text- und Sprachchat** (räumliches Audio)  
+- **Whiteboards** (Upload & Download von Materialien)  
+- **Objektbibliothek** (Auswahl und Platzierung von 3D-Objekten)  
+- **Avatar-Erstellung** über **ReadyPlayerMe**  
+- **Emotes** und einfache Gesten für Interaktion  
+- **Screenshot-Funktion** (lokale Speicherung)  
 
-- **Voice-Chat:** Standardmäßig aktiv, Mikrofon kann im Menü deaktiviert werden
-- **Text-Chat:** Öffnen mit **Enter**
-- **Private Gespräche:** Im Avatar-Menü auswählbar
-
----
-
-## :classical_building: Erste Schritte im Raum
-
-1. **Begrüßungsbereich:** Hier findest du Informationen zu Steuerung, Projekt und Support.
-2. **Hauptlobby:** Zentraler Treffpunkt, von hier aus gelangst du in alle Themenräume.
-3. **Lehr-Lernräume:** Interaktive Bereiche mit Whiteboards, Displays, Objekten und Pinnwänden.
-4. **Posterfläche:** Ideal für studentische Präsentationen, Mini-Ausstellungen und Reflexionsaufgaben.
-
-> :mortar_board: Tipp: Viele Bereiche bieten **kontextabhängige Interaktionen** – z. B. wenn du dich einem Objekt oder Board näherst.
+> PDFs werden nur unter Windows zuverlässig auf Whiteboards dargestellt.  
+> Bilder, Audiodateien und Videos werden direkt im Raum angezeigt.
 
 ---
 
-## :person_standing: Avatar anpassen
+## :classical_building: Räume und Aufbau
 
-1. Öffne das **Avatar-Menü** (über ESC → „Avatar“).
-2. Wähle Körperform, Kleidung, Farben und ggf. Accessoires.
-3. Bestätige mit **Speichern**.
+EOLA bestand aus zwei Haupträumen mit verschiedenen Lernbereichen:
 
-Die Avatare sollen die Individualität fördern und soziale Präsenz stärken, ohne realistische Abbilder zu erzwingen.
+### 1. Schulgebäude
+- **Erdgeschoss:** Lehramtsmuseum, Pausenhof  
+- **1. OG:** Expedition Praktikum  
+- **2. OG:** Poster- und Ausstellungsflächen  
 
----
-
-## :brain: Erste Aufgaben
-
-Wenn du EOLA zum ersten Mal nutzt:
-
-1. Betrete die **Hauptlobby**.
-2. Suche die **„Einführungstafel“**.
-3. Lies die **Hinweise zur Bewegung & Kommunikation**.
-4. Führe einen kurzen **Voice-Check** durch.
-5. Besuche anschließend den **Raum „Lehr-Lern-Stationen“**.
+### 2. Planspielraum
+- **Erdgeschoss:** Abstimmungsflächen, Einleitung  
+- **1. OG:** Sechs Gruppenräume für das Planspiel (mit Whiteboards und Reflexionszonen)
 
 ---
 
-## :puzzle_piece: Fehlerbehebung (Basics)
+## :warning: Häufige Probleme und Lösungen
 
 | Problem | Lösung |
-|---------|--------|
-| „EOLA.exe startet nicht“ | Stelle sicher, dass du Schreibrechte im Ordner hast und entpacke die ZIP-Datei vollständig. |
-| Kein Ton / Mikro | Mikrofon im Betriebssystem prüfen → EOLA ggf. neu starten. |
-| Grafikfehler | Aktuelle Grafikkartentreiber installieren. |
-| Serververbindung fehlschlägt | WLAN/LAN prüfen – ggf. VPN-Verbindung trennen. |
+|:---|:---|
+| **Schwarzer Bildschirm** | Anwendung neu starten; vollständigen Ordner entpacken; ggf. Firewall prüfen. |
+| **macOS: keine Reaktion beim Start** | Sicherheitseinstellungen öffnen → *„Trotzdem öffnen“* anklicken. |
+| **Keine Internetverbindung / Login nicht möglich** | WLAN oder LAN prüfen; VPN ggf. deaktivieren. |
+| **Voice-Chat funktioniert nicht** | Mikrofonberechtigungen im System prüfen und im EOLA-Menü aktivieren. |
+| **Whiteboard zeigt keine PDFs** | PDF-Format prüfen; ggf. PNG oder JPG verwenden. |
+
+---
+
+## :bulb: Tipps
+
+- EOLA kann im **Fenster- oder Vollbildmodus** gestartet werden (Optionen im Hauptmenü).  
+- Wenn Fenster „hängt“: mit `Alt+Tab` oder `Cmd+Tab` wechseln, dann zurück.  
+- Das Hilfetutorial (`?` oben links) kann jederzeit erneut geöffnet werden.  
+- Avatare lassen sich im Menü über „Avatar erstellen“ anpassen.
+
+---
+
+## :information_source: Support & Feedback
+
+Bei technischen Problemen oder Nachfragen zur Nachnutzung:  
+📧 **colab@uni-wuppertal.de**
+
+Bitte gib bei Support-Anfragen an:  
+- verwendete **EOLA-Version**,  
+- Betriebssystem (Windows/macOS),  
+- kurze Fehlerbeschreibung oder Screenshot.
 
 ---
 
 ## :compass: Nächster Schritt
 
-:arrow_right: Weiter zu [**03 – Einsatz in der Lehre**](./03-Einsatz-in-der-Lehre.md)\
-Hier erfährst du, wie EOLA konkret in Lehrveranstaltungen genutzt wird, mit Beispielen und didaktischen Tipps.
+➡ Weiter zu **[03 – Einsatz in der Lehre](./03-Einsatz-in-der-Lehre.md)**  
+Dort findest du Beispiele, wie EOLA in Seminaren und Lehrveranstaltungen genutzt wurde.
