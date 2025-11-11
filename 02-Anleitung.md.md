@@ -1,6 +1,7 @@
 ---
 title: Anleitung.md
 ---
+
 # :puzzle_piece: 02 – Anleitung / Einstieg
 
 > **Ziel:** Diese Seite hilft dir, EOLA herunterzuladen, zu starten und dich in der Umgebung zurechtzufinden.\
@@ -11,7 +12,7 @@ title: Anleitung.md
 ## :rocket: Was ist EOLA?
 
 **EOLA – Virtueller Entdeckungsort Lehramt** ist eine **dreidimensionale, interaktive Lernumgebung** für Lehramtsstudierende und Lehrende.\
-Das Projekt wird vom **CoLaB (Collaboration Lab der School of Education)** an der **Bergischen Universität Wuppertal** entwickelt.
+Das Projekt wird vom **CoLaB (Community LehrerInnebildung)** an der **Bergischen Universität Wuppertal** entwickelt.
 
 Mit EOLA kannst du dich mit anderen Lehramtsstudierenden austauschen, virtuelle Räume erkunden, Materialien präsentieren und gemeinsam Ideen entwickeln.
 
