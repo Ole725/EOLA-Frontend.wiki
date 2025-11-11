@@ -1,121 +1,108 @@
 ---
 title: Raeume und Funktionen.md
 ---
+# :classical_building: 04 – Räume & Funktionen
 
-# :construction_site: 04 – Räume & Funktionen
-
-> **Ziel:** Diese Seite beschreibt die verfügbaren Räume, ihre Funktionen und Einsatzmöglichkeiten in EOLA – vom Foyer über Seminarräume bis zu individuellen Lerninseln.\
+> **Ziel:** Diese Seite beschreibt die in EOLA verfügbaren Räume, ihre Struktur und typischen Einsatzmöglichkeiten in der Lehre.  
 > **Stand:** November 2025
 
 ---
 
-## :compass: Übersicht
+## :compass: Überblick
 
-EOLA besteht aus mehreren thematisch gestalteten **Räumen**, die je nach Lehrszenario genutzt oder angepasst werden können.\
-Alle Räume sind **modular aufgebaut** und können in Unity dupliziert, verändert oder erweitert werden.
-
----
-
-## :classical_building: Hauptbereiche in EOLA
-
-| Bereich | Beschreibung | Typischer Einsatz |
-|---------|--------------|-------------------|
-| **Foyer** | Start- und Treffpunkt. Enthält Grundinformationen, Portale zu anderen Räumen und Orientierungshilfen. | Einführung, Begrüßung, Raumübersicht |
-| **Seminarraum** | Standardraum für Lehrveranstaltungen mit Whiteboard, Sitzbereich und Präsentationsfläche. | Seminare, Workshops, Diskussionen |
-| **Projekt- & Gruppenräume** | Kleinere Arbeitsräume mit Interaktionsflächen. | Gruppenarbeit, Tutorien, Projektphasen |
-| **Galerie / Ausstellungsraum** | Offene Fläche mit Präsentationswänden und Beleuchtung. | Poster-Session, Ausstellung, Abschlusspräsentation |
-| **Outdoor-Areal** | Offene Landschaft mit Wegen, Pavillons und Lerninseln. | informelle Treffen, Exploration, Entspannung |
-| **Labor / Entwicklungsraum** | Technischer Raum für Experimente, Tests und interne Entwicklung. | Forschung, Prototyping, Lehrversuche |
+EOLA besteht aus zwei zentralen Bereichen – der **Schule** und dem **Planspielraum Schulkonferenz** – sowie mehreren thematischen Lern- und Reflexionsräumen.  
+Alle Bereiche sind miteinander verknüpft und können je nach Lehrveranstaltung individuell genutzt werden.
 
 ---
 
-## :puzzle_piece: Funktionen und Werkzeuge
+## :school: Bereich 1 – Schule
 
-### :microphone: Kommunikation
+Die **Schule** bildet den größten Raumkomplex in EOLA.  
+Sie umfasst den **Schulhof** als zentralen Startpunkt und mehrere **Etagen** mit unterschiedlichen Lernumgebungen.
 
-| Funktion | Beschreibung | Hinweise |
-|----------|--------------|----------|
-| **Voice-Chat** | Direkte Sprachkommunikation über Mikrofon; Umgebungsabhängig (3D-Sound). | In lauten Räumen ggf. Headset empfohlen |
-| **Text-Chat** | Chatfenster mit öffentlichem oder Gruppenkanal. | Ideal für stille Phasen oder Notizen |
-| **Emotes & Gesten** | Kurze visuelle Signale (z. B. Klatschen, Nicken, Tanzen). | Fördert nonverbale Interaktion |
+| Raum / Bereich | Beschreibung | Typischer Einsatz |
+|----------------|---------------|-------------------|
+| **Schulhof** *(Startpunkt)* | Offener Eingangsbereich, von dem alle Räume erreichbar sind. Dient als Treffpunkt und Orientierungspunkt. | Einstieg, Kennenlernen, Navigation |
+| **Erdgeschoss** | Enthält verschiedene Klassenzimmer und Bereiche für den Austausch. | Freies Erkunden, Gespräche, Einstieg in Aktivitäten |
+| **1. Etage – Museum** | Ausstellungsbereich mit Stationen zu Bildungsgeschichte und Unterrichtsentwicklung. | Erkunden, Informieren, historisches Lernen |
+| **2. Etage – EOP Expedition Praktikum** | Lernpfad mit mehreren Stationen zur Reflexion der Erfahrungen im Eignungs- und Orientierungspraktikum. | Stationenlernen, Gruppenreflexion, individuelle Bearbeitung |
+| **Aufstellungsflächen** | Flächen zur Präsentation von Ergebnissen oder Themenplakaten. | Ausstellungen, Projektpräsentationen, Abschlussreflexion |
 
----
-
-### :frame_photo: Präsentation & Medien
-
-| Funktion | Beschreibung | Anwendung |
-|----------|--------------|-----------|
-| **Whiteboard / Pinnwand** | Interaktive Fläche für Texte, Bilder, QR-Codes, Links oder Screenshots. | Brainstorming, Gruppenarbeit |
-| **Posterflächen** | Große Wände mit Platz für Präsentationen oder Forschungsposter. | Studierendenprojekte, Tagungen |
-| **Medienplayer** | Abspielen von Videos oder Audiodateien direkt im Raum. | Einführungsvideos, Lehrclips |
-| **Objektbibliothek** | Zugriff auf 3D-Objekte zum Platzieren im Raum. | Veranschaulichung, Szenengestaltung |
+> :bulb: Der Schulhof ist der Startpunkt für alle Nutzenden. Von hier aus gelangen sie über Türen oder Portale zu den weiteren Etagen.
 
 ---
 
-### :joystick: Steuerung & Navigation
+## :museum: Museum – Geschichte der Schule
 
-| Aktion | Eingabe (Desktop) | Beschreibung |
-|--------|:-----------------:|--------------|
-| **Bewegen** | WASD oder Pfeiltasten | Fortbewegung im Raum |
-| **Kamera drehen** | Mausbewegung | Blickrichtung ändern |
-| **Interagieren** | E oder Klick | Objekte aktivieren |
-| **Menü öffnen** | ESC | Einstellungen und Raumübersicht |
-| **Screenshot** | F12 | Schnappschussfunktion (lokal gespeichert) |
+Im **Museum** (1. Etage der Schule) können Studierende und Lehrende verschiedene Themen zur Geschichte der Schule entdecken.  
+Hier finden sich digitale Exponate, Texttafeln und Visualisierungen, die zum Erkunden und Nachdenken anregen.
 
-> :bulb: Tipp: In der mobilen Version werden Joystick und Touch-Steuerung verwendet – siehe [06 – Mobile Anpassungen](./06-Mobile-Anpassungen.md).
+**Beispiele für Inhalte:**
+- Ausstellung zur Schulgeschichte (Schulmuseum Dortmund)  
+- Raum „Schnörkelpfad“ mit künstlerischen und reflektiven Elementen  
+- Themenräume zu historischen und gesellschaftlichen Perspektiven von Bildung  
 
----
-
-## :art: Raumgestaltung
-
-Jede Lehrperson kann eigene Räume anlegen oder bestehende Umgebungen duplizieren.\
-Im Unity-Projekt sind dafür folgende **Prefabs** und **Templates** vorgesehen:
-
-| Raumtyp | Unity-Prefab | Anpassbare Elemente |
-|---------|--------------|---------------------|
-| **Seminarraum** | `Room_Seminar.prefab` | Tische, Stühle, Whiteboard, Projektor |
-| **Galerie** | `Room_Gallery.prefab` | Posterflächen, Beleuchtung, Musik |
-| **Foyer** | `Room_Foyer.prefab` | Infostände, Portale, Startpunkte |
-| **Outdoor-Areal** | `Room_Outdoor.prefab` | Gelände, Vegetation, Soundkulisse |
-
-> :brick: Räume werden über die Unity-Hierarchie verwaltet und können mit Szenen-IDs versehen werden, um sie im Netzwerk-Backend eindeutig zu identifizieren.
+> Alle Ausstellungsbereiche wurden von Studierenden und Mitarbeitenden des Projekts CoLaB konzipiert und gestaltet.
 
 ---
 
-## :wrench: Erweiterbare Funktionen
+## :compass: Expedition Praktikum (EOP)
 
-### :one: Raum-Portale
+Die **Expedition Praktikum** ist ein virtueller Lernpfad zur Reflexion schulpraktischer Erfahrungen im Eignungs- und Orientierungspraktikum.  
+An mehreren **Stationen** bearbeiten Studierende Aufgaben, Fragen oder Impulse, einzeln oder in Kleingruppen.
 
-- Verlinken verschiedene Szenen (z. B. vom Foyer in den Seminarraum).
-- Implementiert über **Trigger-Zonen** mit automatischem Szenenwechsel.
+| Element | Beschreibung |
+|----------|---------------|
+| **Stationenpfad** | Nacheinander angeordnete Reflexionsstationen mit Materialien und Aufgabenstellungen. |
+| **Interaktive Tafeln** | Aktivierbare Elemente mit Texten, Bildern oder Reflexionsfragen. |
+| **Abschlussstation** | Ort für gemeinsame Auswertung und Austausch. |
 
-### :two: Voice-Zonen
-
-- Definieren Audio-Bereiche mit einstellbarer Reichweite.
-- Ideal für parallele Gruppenarbeiten im selben Raum.
-
-### :three: Interaktive Objekte
-
-- Aktivierbare Gegenstände, z. B. Info-Tafeln, Türen, Quiz-Elemente.
-- Erweiterbar über das `IInteractable`-Interface im Unity-Projekt.
+> Entwickelt von **Eva Parusel, Steffi Köter-Mathes und Lisa Kutsch**, gestaltet von **Christina Klöpper (CC-BY)**.
 
 ---
 
-## :compass: Didaktischer Nutzen
+## :classical_building: Bereich 2 – Planspielraum Schulkonferenz
 
-EOLA-Räume sind **nicht nur Orte**, sondern **pädagogische Werkzeuge**.\
-Sie ermöglichen:
+Der **Planspielraum Schulkonferenz** bildet eine virtuelle Simulation einer realen Schulkonferenz.  
+Hier können Lehramtsstudierende in verschiedenen **Rollen** (Lehrkräfte, Schulleitung, Elternvertretung, Schülervertretung) pädagogische und organisatorische Themen diskutieren.
 
-- **Erfahrungsorientiertes Lernen:** Räume als Lernlandschaften.
-- **Soziale Orientierung:** Bewegung und Begegnung fördern Kommunikation.
-- **Eigenständiges Arbeiten:** Studierende gestalten aktiv ihre Lernumgebung.
-- **Reflexion:** Räume schaffen symbolische Distanz für Perspektivwechsel.
+| Raum / Bereich | Beschreibung | Typischer Einsatz |
+|----------------|---------------|-------------------|
+| **Einführungsbereich** | Start- und Informationszone mit Hinweisen zum Ablauf des Planspiels. | Einstieg, Rollenverteilung |
+| **Aufstellungsflächen** | Wände zur Präsentation von Gruppen- oder Rolleninformationen. | Vorbereitung, Visualisierung |
+| **Klassenräume (1–6)** | Sechs Gruppenräume, die jeweils einer Schulkonferenz-Rolle zugeordnet sind. | Gruppenarbeit, Diskussion, Vorbereitung auf Plenum |
 
-> :speech_balloon: „Lernräume in EOLA sind mehr als virtuelle Architektur – sie sind didaktische Räume für Interaktion, Reflexion und Gestaltung.“
+> Das Planspiel wurde als Lehrveranstaltungs- und Prüfungsszenario entwickelt und zuletzt im Sommersemester 2025 durchgeführt.  
+> Konzept: **Lisa Kutsch, Alexandra Katsnelson & Jule Lorleberg**  
+> Raumgestaltung: **Alexandra Katsnelson, Kevin Stegemann & Sophia Gavryushina**
+
+---
+
+## :speech_balloon: Interaktion & Kommunikation
+
+| Funktion | Beschreibung |
+|-----------|---------------|
+| **Text-Chat** | Öffentlicher Chat für alle Anwesenden. |
+| **Avatar-Gesten** | Kurze Emotes wie Winken, Nicken oder Tanzen. |
+| **Namensanzeige** | Über jedem Avatar wird der gewählte Nutzername angezeigt. |
+
+> Sprachkommunikation läuft außerhalb von EOLA (z. B. via Zoom oder Discord).
+
+---
+
+## :joystick: Steuerung & Navigation
+
+| Aktion | Tastatur / Maus | Beschreibung |
+|---------|------------------|--------------|
+| **Bewegen** | `W`, `A`, `S`, `D` oder Pfeiltasten | Fortbewegung |
+| **Blickrichtung ändern** | Mausbewegung | Kamera drehen |
+| **Interagieren** | `E` oder Mausklick | Objekte oder Tafeln aktivieren |
+| **Menü öffnen / Logout** | `ESC` | Einstellungen |
+| **Sprung** | `Leertaste` | Hindernisse überqueren |
 
 ---
 
 ## :compass: Nächster Schritt
 
-:arrow_right: Weiter zu [Avatare & Interaktion](./05-Avatare-Interaktion.md)\
-Hier wird erklärt, wie EOLA aufgebaut ist, welche Engine und Netzwerkarchitektur verwendet wird und wie neue Inhalte integriert werden können.
+➡ Weiter zu [**05 – Avatare & Interaktion**](./05-Avatare-Interaktion.md)  
+Hier erfährst du, wie du deinen Avatar anpasst und dich mit anderen im Raum austauschen kannst.
