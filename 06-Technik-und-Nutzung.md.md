@@ -1,121 +1,118 @@
 ---
 title: Technik und Nutzung.md
 ---
-# 06 – Technik & Nutzung
+# ⚙️ 06 – Technik & Nutzung
 
-## ⚙️ Überblick
-
-Dieses Kapitel beschreibt die technischen Grundlagen von **EOLA – Virtueller Erlebnisort Lehramt**.  
-EOLA basiert auf der **Unity-Engine** und nutzt moderne Netzwerktechnologien, um eine stabile, immersive und plattformübergreifende Mehrspieler-Erfahrung zu ermöglichen.  
-Ziel ist es, Lehr- und Lernszenarien in einer performanten, sicheren und leicht zugänglichen 3D-Umgebung bereitzustellen.
+> **Ziel:** Dieses Kapitel beschreibt die technischen Grundlagen, die Installation und die Nutzung von **EOLA – Virtueller Entdeckungsort Lehramt**.  
+> **Stand:** November 2025  
 
 ---
 
-## 🧩 Systemarchitektur
+## 🧩 Überblick
 
-EOLA verwendet eine **Client-Server-Struktur** auf Basis von **Unity Mirror**, um die Kommunikation zwischen Teilnehmenden zu koordinieren.
+**EOLA** wurde mit der **Unity Engine** entwickelt und nutzt das Netzwerkframework **Mirror**, um Mehrspieler-Sitzungen in Echtzeit zu ermöglichen.  
+Die Anwendung ist für **Windows** und **macOS** verfügbar und bietet eine gemeinsame, interaktive 3D-Umgebung für Lehramtsstudierende und Lehrende.  
 
-### Architekturüberblick
-- **Client:** Darstellung der virtuellen Welt, Steuerung, Interaktion  
-- **Server:** Verwaltung von Sitzungen, Synchronisation, Datenhaltung  
-- **Datenkommunikation:** Netzwerkpakete mit Bewegungsdaten, Chat, Voice und Objektzuständen  
-- **Persistenz:** Benutzer- und Sitzungsdaten werden in einer zentralen Datenbank gespeichert  
-
-### Plattformen
-- Windows  
-- macOS  
-- (In Arbeit) Mobile Endgeräte (Android, iOS, Tablets)  
-- (In Entwicklung) VR-Systeme (Meta Quest, Pico)
+Auch nach Abschluss des Projekts kann EOLA weiterhin genutzt werden – es erfolgt jedoch keine aktive Weiterentwicklung mehr.  
 
 ---
 
-## 🧱 Technische Basis
+## 🧱 Technische Grundlage
 
 | Komponente | Beschreibung |
 |-------------|---------------|
-| **Game Engine** | Unity (aktuelle LTS-Version) |
-| **Netzwerk-Framework** | Mirror (Open Source Multiplayer Framework für Unity) |
-| **Voice Chat** | Dissonance Voice Chat mit 3D-Audio |
-| **Grafikpipeline** | Universal Render Pipeline (URP) |
-| **Scripting Backend** | C# mit IL2CPP |
-| **Versionierung** | Git mit GitHub Repository |
-| **CI/CD** | GitHub Actions für automatisierte Builds und Tests |
-| **Build-Ziele** | Windows, macOS, Android, iOS, VR (OpenXR) |
+| **Engine** | Unity (LTS-Version) |
+| **Netzwerk-Framework** | Mirror (Open Source Multiplayer-System für Unity) |
+| **Voice Chat** | Dissonance Voice Chat mit Spatial Audio |
+| **Scripting** | C# |
+| **Render Pipeline** | Universal Render Pipeline (URP) |
+| **Plattformen** | Windows, macOS |
+| **Entwicklungszeitraum** | 2022–2025 im Rahmen des Projekts CoLaB (EhLSa Q1) |
 
 ---
 
 ## 💻 Systemanforderungen
 
-### Empfohlene Mindestanforderungen (Desktop)
-| Komponente | Empfehlung |
-|-------------|-------------|
-| **Betriebssystem** | Windows 10/11 oder macOS 13+ |
-| **Prozessor** | Quad-Core CPU (Intel i5 oder Apple M1) |
+| Komponente | Mindestanforderung |
+|-------------|--------------------|
+| **Betriebssystem** | Windows 10/11 oder macOS 12+ |
+| **Prozessor** | Dual-Core CPU (Intel i5 oder Apple M1 empfohlen) |
 | **Arbeitsspeicher** | 8 GB RAM |
-| **Grafik** | Dedicated GPU (z. B. NVIDIA GTX 1060 oder Apple M1) |
-| **Netzwerk** | Breitbandverbindung mit stabiler Latenz <100 ms |
+| **Grafik** | Integrierte oder dedizierte GPU |
+| **Speicherplatz** | ca. 3 GB freier Speicher |
+| **Netzwerk** | Stabile Internetverbindung (mind. 10 Mbit/s) |
+| **Audio** | Mikrofon & Lautsprecher oder Headset empfohlen |
 
-### Mobile & VR
-- Optimiert für energieeffiziente Nutzung (30–60 FPS)
-- Dynamische Anpassung von Texturqualität & Framerate
-- Reduzierte Post-Processing-Effekte für schwächere Geräte
-
----
-
-## 🌐 Netzwerk & Synchronisation
-
-- **Mirror Networking:** sorgt für Synchronität zwischen allen Clients.  
-- **Serversteuerung:** Der Host/Server synchronisiert Spielerbewegungen, Objekte und Voice-Daten.  
-- **Interpolation & Prediction:**  
-  - Bewegungsvorhersage (Dead Reckoning)  
-  - Glättung von Spielerpositionen bei Netzwerklatenz  
-- **Datensicherheit:** Verschlüsselte Verbindungen via SSL (bei Web-/Mobile-Verbindungen)  
+> 💡 Hinweis: Für eine flüssige Nutzung werden ein Headset und eine kabelgebundene Netzwerkverbindung empfohlen.  
 
 ---
 
-## 🎮 Performance & Optimierung
+## 🧑‍💻 Installation & Start
 
-EOLA setzt auf verschiedene Maßnahmen zur Performance-Steigerung:
+### 🔹 Windows
+1. Lade die **EOLA.exe** aus der bereitgestellten Quelle herunter.  
+2. Da EOLA keine signierte Anwendung ist, erscheint beim Start möglicherweise eine Sicherheitswarnung.  
+   - Wähle **„Weitere Informationen“ → „Trotzdem ausführen“**, um die Anwendung zu starten.  
+3. Beim ersten Start wird EOLA entpackt und initialisiert (dies kann einige Sekunden dauern).
 
-- **Level of Detail (LOD):** Reduktion der Polygonzahl bei entfernten Objekten  
-- **Baked Lighting:** vorab berechnete Lichtquellen zur Entlastung der GPU  
-- **Texture Compression:** ASTC (Android) und PVRTC (iOS)  
-- **Dynamic Resolution Scaling:** Anpassung der Auflösung an die Framerate  
-- **Object Pooling:** Wiederverwendung von Objekten, um Speicher zu sparen  
-
----
-
-## 🧰 Erweiterungen & Integrationen
-
-EOLA ist modular aufgebaut und lässt sich flexibel erweitern.  
-Der aktuelle Entwicklungsplan umfasst:
-
-- **Mobile Anpassung** → EOLA für Smartphones & Tablets  
-- **VR-Integration** → Meta Quest, Pico (über OpenXR)  
-- **Barrierefreiheit** → UI-Skalierung, Screenreader-Support, adaptive Steuerung  
-- **Lernraum-Erweiterungen** → neue Räume und Tools für fachspezifische Nutzung  
+### 🔹 macOS
+1. Lade die **EOLA.app** herunter und verschiebe sie in den **Programme-Ordner**.  
+2. Beim ersten Start kann macOS eine Sicherheitswarnung anzeigen, da die App nicht aus dem App Store stammt.  
+   - Öffne in diesem Fall:  
+     **Systemeinstellungen → Datenschutz & Sicherheit → App trotzdem öffnen**  
+3. Danach lässt sich EOLA normal starten.
 
 ---
 
-## 🧑‍🔧 Nutzung & Setup
+## 🔑 Registrierung & Login
 
-1. **Installation**  
-   - Download der EOLA-Installationsdatei (Windows/macOS)  
-   - Optional: mobile Version über App Store / Google Play (in Planung)  
+Beim ersten Start wird der **Login-Bildschirm** angezeigt.
 
-2. **Login & Authentifizierung**  
-   - Zugang über Universitäts-Login oder Gastzugang  
-   - Login-Screen mit direkter Serververbindung  
+- Wähle **„Registrieren“**, um ein neues Konto anzulegen.  
+  - Es werden ein Benutzername, Passwort und eine gültige E-Mail-Adresse benötigt.  
+- Nach erfolgreicher Registrierung kannst du dich über **„Anmelden“** einloggen.  
+- Beim nächsten Start reicht die **Anmeldung** – das Konto bleibt erhalten.  
+- Nach dem Login wird dein **Avatar** geladen oder kann über **„Avatar erstellen“** neu erstellt werden.
 
-3. **Netzwerkeinstellungen**  
-   - Standardport: 7777 (konfigurierbar)  
-   - Voice-Chat-Server: integriert (Dissonance)  
+---
+
+## 🌐 Netzwerk & Kommunikation
+
+EOLA nutzt das **Mirror Framework** für die Verbindung zwischen Server und Teilnehmenden.
+
+- **Server/Host**: verwaltet Räume und synchronisiert Positionen, Objekte und Chat.  
+- **Clients**: stellen die 3D-Welt dar und senden Aktionen, Sprach- und Textdaten.  
+- **Voice Chat**: integriert über **Dissonance Voice Chat** mit räumlicher Audiowiedergabe (Spatial Audio).  
+- **Text Chat**: unten links im Bildschirm; ermöglicht schriftliche Kommunikation im Raum.
+
+---
+
+## 🎧 Audio & Performance
+
+- **3D-Audio:** Stimmen werden lauter oder leiser je nach räumlicher Entfernung.  
+- **Headset-Empfehlung:** für klare Sprachübertragung und weniger Echo.  
+- **Optimierte Darstellung:** EOLA verwendet statische Beleuchtung und optimierte Modelle für stabile Framerates auf Standardgeräten.  
+
+> 💬 Falls Audio oder Mikrofon nicht funktionieren, überprüfe bitte die Systemberechtigungen für EOLA in Windows oder macOS.
+
+---
+
+## ⚙️ Bekannte Hinweise
+
+- Beim ersten Start kann das Laden der Avatare und Umgebungen einige Sekunden dauern.  
+- Auf manchen Geräten kann beim Wechseln zwischen Fenstern die Maussteuerung kurzzeitig deaktiviert sein (ESC-Taste drücken, um sie zu reaktivieren).  
+- EOLA benötigt während der Nutzung eine stabile Internetverbindung.  
+
+---
+
+## 🧭 Zusammenfassung
+
+EOLA bietet eine leicht zugängliche, technisch stabile Umgebung für digitale Lehr-Lern-Szenarien.  
+Dank Unity und Mirror funktioniert das System plattformübergreifend, ohne komplexe Installation oder zusätzliche Software.  
 
 ---
 
 ## 🔗 Weiterführend
 
-➡ Weiter zu [07 – Zukunft & Weiterentwicklung](./07-Zukunft-Weiterentwicklung.md)  
-⬅ Zurück zu [05 – Avatare & Interaktion](./05-Avatare-Interaktion.md)
-
----
+➡ Weiter zu [**07 – Zukunft & Weiterentwicklung**](./07-Zukunft-Weiterentwicklung.md)  
+⬅ Zurück zu [**05 – Avatare & Interaktion**](./05-Avatare-Interaktion.md)
