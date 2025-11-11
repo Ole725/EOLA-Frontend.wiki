@@ -1,6 +1,7 @@
 ---
 title: Danke und Lizenzen.md
 ---
+
 # 08 – Danke & Lizenzen
 
 ## 💖 Dank & Anerkennung
@@ -118,7 +119,7 @@ Sophia Gavryushina · Bernhard Wallenfels
   [Link](https://de.wikipedia.org/wiki/Note_(Musik)#/media/Datei:Parts_of_a_musical_note.svg)
 
 **Spanischraum:**  
-*(Noch zu ergänzen – Platzhalter Alexandra …)*
+- *Puns Poster* Alexandra Katsnelson CC-BY
 
 ---
 
@@ -161,7 +162,7 @@ Sophia Gavryushina · Bernhard Wallenfels
 ### 🪵 Texturen *(Platzhalter)*
 
 Hier werden noch die **Quellen und Lizenzen der verwendeten Texturen** ergänzt.  
-*(Hinweis: Nachzutragen durch Christina Klöpper – ggf. CC0 / CC-BY-Angaben prüfen.)*
+*(Hinweis: Nachzutragen durch Bernhard Wallenfels – ggf. CC0 / CC-BY-Angaben prüfen.)*
 
 ---
 
