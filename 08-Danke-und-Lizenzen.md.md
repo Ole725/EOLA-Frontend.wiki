@@ -70,7 +70,7 @@ Sophia Gavryushina · Bernhard Wallenfels
 |----------|-------------|-----------------|
 | Inhalt & Didaktik | Eva Parusel · Steffi Köter-Mathes · Lisa Kutsch | CC-BY |
 | Design | Christina Klöpper | CC-BY |
-| Radio | “VINTAGE RETRO RADIO” by Pavlo_Holubov – [Sketchfab-Link](https://skfb.ly/6VvNF) | CC-BY 4.0 ([License](http://creativecommons.org/licenses/by/4.0/)) |
+| Radio | Sophia Gavryushina | CC-BY |
 
 ---
 
@@ -87,6 +87,38 @@ Sophia Gavryushina · Bernhard Wallenfels
 | Umsetzung Raum | Kevin Stegemann | CC-BY |
 | Objekte | Sophia Gavryushina | CC-BY |
 | Texte & Bilder | Lisa Kutsch · Jule Lorleberg · Alexandra Katsnelson | CC-BY |
+
+#### Poster im Planspielraum
+
+**Englischraum:**  
+- *Flag of the United Kingdom*  
+  Autor: *Unknown author* – Lizenz: *Public Domain (Gemeinfrei)*  
+  [Link](https://en.wikipedia.org/wiki/File:Flag_of_the_United_Kingdom.svg?uselang=en#License)  
+- *Flag of the United States (DDD-F-416E specifications)*  
+  Autoren: *Dbenbenn, Zscout370, Jacobolus, Indolences, Technion* – Lizenz: *Gemeinfrei*  
+  [Link](https://de.wikipedia.org/wiki/Flagge_der_Vereinigten_Staaten#/media/Datei:Flag_of_the_United_States_(DDD-F-416E_specifications).svg)
+
+**Erdkunderaum:**  
+- *Karte der Welt (TUBS)*  
+  Autor: *TUBS* – Lizenz: *CC-BY-SA 3.0*  
+  [Link](https://commons.wikimedia.org/w/index.php?curid=22345141)
+
+**Geschichtsraum:**  
+- *HMW AB 2251.1: Schulwandbild „Die Teilung Deutschlands“*  
+  Autor: *Mitte Museum / Bezirksamt Mitte von Berlin* – Lizenz: *CC0*  
+  Permalink: [museum-digital.de/object/1484665](https://nat.museum-digital.de/object/1484665)  
+  <cite class="h-cite"><a class="u-url p-name" href="https://nat.museum-digital.de/object/1484665">"HMW AB 2251.1: Schulwandbild „Die Teilung Deutschlands“"</a>, <time class="dt-published">2025-09-29 13:13:59</time> (CC0 © <span class="p-author h-card">Mitte Museum/Bezirksamt Mitte von Berlin</span>, abgerufen am: <time>2025-10-20</time>)</cite>
+
+**Musikraum:**  
+- *Notenwerte.jpg*  
+  Autor: *Hondali* – Lizenz: *CC BY-SA 4.0*  
+  [Link](https://de.wikipedia.org/wiki/Note_(Musik)#/media/Datei:Notenwerte.jpg)  
+- *Parts_of_a_musical_note.svg*  
+  Autor: *F l a n k e r* – Lizenz: *Gemeinfrei*  
+  [Link](https://de.wikipedia.org/wiki/Note_(Musik)#/media/Datei:Parts_of_a_musical_note.svg)
+
+**Spanischraum:**  
+*(Noch zu ergänzen – Platzhalter Alexandra …)*
 
 ---
 
@@ -110,8 +142,8 @@ Sophia Gavryushina · Bernhard Wallenfels
 | Bücher | Sophia Gavryushina | CC-BY |
 | Globus | Bernhard Wallenfels | CC-BY |
 | Donut | — | CC0 |
-| Figur weiblich | — | ??? |
-| Figur männlich | — | ??? |
+| Figur weiblich | — | CC0 |
+| Figur männlich | — | CC0 |
 | E-Piano | Sophia Gavryushina | CC-BY |
 | Pavillon | Christina Klöpper | CC-BY |
 | Würfel / Cubus / Sphäre | — | CC0 |
@@ -123,6 +155,13 @@ Sophia Gavryushina · Bernhard Wallenfels
 
 - Sound Effect by [u_l36yarkevq](https://pixabay.com/de/users/u_l36yarkevq-44329532/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=220833) – via [Pixabay Sound Effects](https://pixabay.com/sound-effects//?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=220833)  
 - Sound Effect by [freesound_community](https://pixabay.com/de/users/freesound_community-46691455/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=59946) – via [Pixabay Sound Effects](https://pixabay.com/sound-effects//?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=59946)
+
+---
+
+### 🪵 Texturen *(Platzhalter)*
+
+Hier werden noch die **Quellen und Lizenzen der verwendeten Texturen** ergänzt.  
+*(Hinweis: Nachzutragen durch Christina Klöpper – ggf. CC0 / CC-BY-Angaben prüfen.)*
 
 ---
 
@@ -141,5 +180,3 @@ Die Software darf genutzt, verändert und weitergegeben werden, solange die Lize
 
 ➡ Weiter zu [09 – Support & Kontakt](./09-Support-und-Kontakt.md)  
 ⬅ Zurück zu [07 – Zukunft & Weiterentwicklung](./07-Zukunft-Weiterentwicklung.md)
-
----
