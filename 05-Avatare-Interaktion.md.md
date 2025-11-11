@@ -1,95 +1,118 @@
 ---
 title: Avatare Interaktion.md
 ---
+# :person_standing: 05 – Avatare & Interaktion
 
-# 05 – Avatare & Interaktion
-
-## 🧍 Überblick
-
-Avatare stehen im Zentrum des Erlebnisses in **EOLA – Virtueller Erlebnisort Lehramt**.  
-Sie repräsentieren die Teilnehmenden in der virtuellen Lernumgebung und ermöglichen Kommunikation, Kooperation und soziale Präsenz.  
-Jede Nutzerin und jeder Nutzer kann den eigenen Avatar individuell gestalten und damit die persönliche Identität im digitalen Raum ausdrücken.
+> **Ziel:** Diese Seite beschreibt, wie in EOLA Avatare erstellt, angepasst und zur Interaktion im Raum genutzt werden können.  
+> **Stand:** November 2025
 
 ---
 
-## 🎨 Avatar-Erstellung & Anpassung
+## :busts_in_silhouette: Überblick
 
-- **Erstellung beim ersten Login:**  
-  Beim ersten Start von EOLA wählt man ein Basis-Modell, das anschließend individuell angepasst werden kann.
-- **Anpassungsmöglichkeiten:**  
-  - Geschlecht, Hautfarbe, Frisur, Kleidung  
-  - Accessoires (z. B. Brillen, Rucksäcke)  
-  - Emotionen und Animationen (z. B. Winken, Klatschen, Tanzen)  
-- **Avatar-Menü:**  
-  Über das Avatar-Menü können Änderungen jederzeit vorgenommen werden.  
-  Dieses ist über das Hauptmenü oder per Schnellzugriff erreichbar.
-- **Didaktischer Nutzen:**  
-  Ein personalisierter Avatar stärkt das Zugehörigkeitsgefühl und fördert die soziale Präsenz im Lernkontext.
+In EOLA bewegen sich alle Nutzenden über **Avatare**, die ihre virtuelle Präsenz im Raum darstellen.  
+Die Avatare werden über die Plattform **Ready Player Me (RPM)** erstellt und können anschließend direkt in EOLA genutzt werden.
+
+Der Avatar ist das zentrale Bindeglied für Orientierung, Begegnung und Interaktion – er repräsentiert jede Person sichtbar und hörbar in der 3D-Umgebung.
 
 ---
 
-## 🗣️ Kommunikation & Soziale Interaktion
+## :sparkles: Avatar-Erstellung mit Ready Player Me
 
-EOLA bietet verschiedene Möglichkeiten der **interaktiven Kommunikation** zwischen den Teilnehmenden:
+Beim ersten Start von EOLA wirst du aufgefordert, deinen Avatar zu erstellen.  
+Dies geschieht über die integrierte Anbindung an **Ready Player Me (RPM)**.
 
-### 💬 Text-Chat
-- Öffentlicher Chat für alle Personen im Raum  
-- Gruppen- und Privatnachrichten  
-- Emoji-Unterstützung  
-- Moderationsfunktionen für Lehrende
+### :one: Schritt-für-Schritt-Anleitung
 
-### 🎙️ Voice-Chat
-- Raumbezogener Voice-Chat mit 3D-Audio  
-- Sprachaktivierung (Push-to-Talk oder Voice Detection)  
-- Option zur Deaktivierung für ruhige Arbeitsphasen oder mobile Nutzung
+1. **Avatar-Erstellung starten**  
+   → Im Hauptmenü auf **„Avatar erstellen“** klicken.
 
-### 😊 Emotes & Gesten
-- Animierte Emotes zur nonverbalen Kommunikation  
-- Reaktionen auf Vorträge oder Diskussionen (z. B. Applaus, Zustimmung, Nachdenk-Geste)  
-- Kombinierbar mit Voice- oder Textkommunikation
+2. **Mit Ready Player Me verbinden**  
+   → Wähle **„Sign in with Ready Player Me“** aus.  
+   Dadurch öffnet sich das RPM-Fenster direkt im EOLA-Interface.
 
----
+3. **Avatar individuell gestalten**  
+   - Gesicht, Haare, Kleidung und Accessoires lassen sich frei anpassen.  
+   - Optional kann ein Selfie hochgeladen werden, um den Avatar automatisch anzupassen.  
+   - Die Anpassung folgt der offiziellen RPM-Dokumentation und bietet viele Gestaltungsmöglichkeiten.
 
-## 🤝 Kollaborative Funktionen
-
-Avatare können in Echtzeit **miteinander interagieren und zusammenarbeiten**:
-
-- **Whiteboards & Posterflächen:**  
-  Gemeinsames Bearbeiten von Inhalten, z. B. für Gruppenarbeiten oder Präsentationen  
-- **Objektinteraktion:**  
-  Verschieben, Platzieren oder Annotieren von Objekten im Raum  
-- **Gruppenräume:**  
-  Separate Lern- und Austauschbereiche für Kleingruppen  
-- **Moderationsfunktionen:**  
-  Lehrende können Teilnehmende in Gruppen einteilen oder in bestimmte Räume teleportieren
+4. **Avatar speichern**  
+   → Nach Abschluss wird der Avatar automatisch in EOLA übernommen.  
+   Beim nächsten Login wird er automatisch geladen.
 
 ---
 
-## 🎯 Didaktische Bedeutung
+## :arrows_counterclockwise: Anmeldung & Wiedererkennung
 
-Die Interaktion zwischen Avataren schafft **soziale Nähe** und unterstützt kollaborative Lernprozesse.  
-EOLA versteht Interaktion nicht nur als funktionales, sondern als **pädagogisches Element**:
-
-- Förderung von Teamarbeit und Kommunikation  
-- Erhöhung der Motivation durch soziale Präsenz  
-- Simulation von realen Unterrichtssituationen in digitalen Räumen  
-- Unterstützung von Peer-Learning und partizipativen Lernformen
+- Beim **ersten Login** ist eine **Registrierung** in EOLA erforderlich.  
+- Bei **weiteren Logins** reicht die normale Anmeldung.  
+- Der Avatar bleibt mit dem Nutzerkonto verknüpft und muss nicht erneut erstellt werden.  
+- Eine spätere Anpassung ist jederzeit über das Menü **„Avatar erstellen“** möglich.
 
 ---
 
-## ⚙️ Technischer Hintergrund (Kurzüberblick)
+## :handshake: Interaktion im Raum
 
-- **Netzwerk-Synchronisation:** Mirror (Unity Networking)  
-- **Sprachübertragung:** Dissonance Voice Chat mit 3D-Audio  
-- **Avatare:** Unity-Character-Modelle mit blendshape-gestützter Animation  
-- **Emotes:** Triggerbare Animationen via UI-Menü  
-- **Synchronisierung:** Position, Bewegung, Gesten werden serverseitig übermittelt
+EOLA bietet verschiedene Möglichkeiten, miteinander und mit der Umgebung zu interagieren.
+
+### :microphone: Voice-Chat mit Spatial Audio
+
+- Über integrierten **Voice-Chat** kann direkt gesprochen werden.  
+- Dank **räumlichem 3D-Sound** verändert sich die Lautstärke je nach Entfernung zwischen Avataren.  
+- Für beste Audioqualität wird ein Headset empfohlen.  
+- Das Mikrofon kann im Menü aktiviert oder deaktiviert werden.
+
+### :speech_balloon: Text-Chat
+
+- Der **Text-Chat** befindet sich unten links im Bildschirm.  
+- Er ermöglicht schriftliche Kommunikation mit allen Anwesenden oder in Gruppen.  
+- Ideal für stille Phasen, technische Probleme oder ergänzende Notizen.
+
+### :raised_hands: Emotionen & Animationen
+
+- Über das **Emotion Wheel** (Emote-Auswahlmenü) können Gesten oder Animationen aktiviert werden, etwa:
+  - Winken, Klatschen, Nicken, Tanzen oder Lachen  
+- Alternativ lassen sich Emotionen über die **Tasten 1–6** auslösen.  
+- Animationen werden direkt vom Avatar ausgeführt und sind für alle sichtbar.
+
+### :frame_photo: Objektbibliothek
+
+- Mit der **Objektbibliothek** können vorbereitete 3D-Objekte in den Raum platziert werden.  
+- Die Bibliothek enthält grundlegende Elemente wie Möbel, Deko-Objekte oder Marker.  
+- Ideal für:
+  - Szenengestaltung in Projekten  
+  - Demonstrationen  
+  - Freies kreatives Arbeiten  
+
+> :bulb: Platzierte Objekte sind lokal sichtbar und dienen der individuellen Raumgestaltung. Eine serverseitige Synchronisierung ist in Entwicklung.
 
 ---
 
-## 🔗 Weiterführend
+## :joystick: Steuerung & Navigation
 
-➡ Weiter zu [06 – Technik & Nutzung](./06-Technik-und-Nutzung.md)  
-⬅ Zurück zu [04 – Räume & Funktionen](./04-Raeume-und-Funktionen.md)
+| Aktion | Eingabe (Desktop) | Beschreibung |
+|--------|:-----------------:|--------------|
+| **Bewegen** | WASD oder Pfeiltasten | Fortbewegung im Raum |
+| **Kamera drehen** | Mausbewegung | Blickrichtung ändern |
+| **Interagieren** | E oder Klick | Objekte aktivieren |
+| **Menü öffnen** | ESC | Einstellungen und Avatar-Menü |
+| **Emotion Wheel öffnen** | TAB | Auswahlmenü für Gesten/Animationen |
+| **Screenshot** | F12 | Schnappschussfunktion (lokal gespeichert) |
+
+> In zukünftigen Versionen wird zusätzlich eine vereinfachte Steuerung für mobile Geräte integriert.
 
 ---
+
+## :wrench: Tipps zur Nutzung
+
+- Wähle einen Avatar-Stil, der dich im Lehrkontext repräsentiert.  
+- Bewege dich mit Bedacht – Nähe und Orientierung sind entscheidend für gute Kommunikation.  
+- In Gruppenräumen hilft es, vereinbarte Treffpunkte zu nutzen (z. B. Schulhof, Planspielraum, Museum).  
+- Falls Ton oder Mikrofon nicht funktionieren, überprüfe die Windows- oder macOS-Berechtigungen.  
+
+---
+
+## :compass: Nächster Schritt
+
+➡ Weiter zu [**06 – Technik & Nutzung**](./06-Technik-und-Nutzung.md)  
+Hier erfährst du, wie EOLA technisch aufgebaut ist und welche Voraussetzungen zur Nutzung erfüllt sein müssen.
