@@ -1,33 +1,34 @@
 ---
 title: Home
 ---
-
 # :house: EOLA – Virtueller Entdeckungsort Lehramt
 
-> **Status:** Startseite / Überblick\
-> **Letzte Aktualisierung:** November 2025
+> **Status:** Startseite / Überblick  
+> **Letzte Aktualisierung:** 2025-11-11
 
 ---
 
 ## :earth_africa: Was ist EOLA?
 
-**EOLA** steht für **Virtueller Entdeckungsort Lehramt**.\
-Es ist eine **3D-Multiplayer-Lernumgebung** für Lehramtsstudierende und Lehrende der Bergischen Universität Wuppertal.\
-Das Ziel ist es, digitale Zusammenarbeit und Lehre in immersiven, interaktiven Räumen zu erproben.
+**EOLA** steht für **Virtueller Entdeckungsort Lehramt**.  
+Es handelt sich um eine **3D-Multiplayer-Lernumgebung** für Lehramtsstudierende und Lehrende der Bergischen Universität Wuppertal.  
+Ziel war es, digitale Zusammenarbeit und Lehre in immersiven, interaktiven Räumen zu erproben.
 
-EOLA wurde im Rahmen des Projekts **CoLaB (EhLSa Q1)** entwickelt.
+EOLA wurde im Rahmen des Projekts **CoLaB (EhLSa Q1)** entwickelt.  
+Weitere Informationen finden sich auf der Projektseite: https://soe.uni-wuppertal.de/de/studium/eola/
 
 ---
 
 ## :dart: Ziel des Wikis
 
-<span dir="">Dieses Wiki dient als **Übersicht** des Projekts EOLA.\
-Es soll dir helfen:</span>
+Dieses Wiki dient als **Übersicht** des Projekts EOLA.  
+Es soll dir helfen:
 
-- das Projekt zu verstehen,
-- EOLA als Austauschraum zu nutzen,
-- EOLA in der Lehre einzusetzen,
-- eigene Beiträge einzubringen.
+- das Projekt zu verstehen,  
+- EOLA als Austauschraum zu nutzen,  
+- EOLA in der Lehre einzusetzen,  
+- Informationen zur Nachnutzung oder Weiterverwendung zu finden.
+
 ---
 
 ## :books: Inhaltsverzeichnis
@@ -46,17 +47,17 @@ Es soll dir helfen:</span>
 
 ---
 
-## :bulb: Mitmachen
+## :bulb: Nutzung & Nachnutzung
 
-EOLA ist **offen für Ideen und Beiträge**!\
-Wenn du Vorschläge, Bugreports oder neue Funktionen einbringen möchtest, wende dich an:
+Wenn du **EOLA für Lehrveranstaltungen einsetzen**, die Inhalte nachnutzen oder Fragen zur Lizenzierung/Integration hast, melde dich bitte bei:
 
-:e-mail: **colab@uni-wuppertal.de**\
-oder eröffne ein Issue im Git-Repository.
+📧 **colab@uni-wuppertal.de**
+
+Bitte gib in der Anfrage an, ob es um **pädagogische Nutzung**, **technische Integration** oder **Lizenzfragen** geht.
 
 ---
 
 ## :compass: Nächster Schritt
 
-:arrow_right: \*\*Weiter zu \*\*[**02 – Anleitung / Einstieg**](./02-Anleitung.md)\
-Dort erfährst du, wie du EOLA installierst, startest und dich im Raum bewegst.
+:arrow_right: **Weiter zu** [**02 – Anleitung / Einstieg**](./02-Anleitung.md)  
+Dort erfährst du, wie du EOLA startest und dich in der Umgebung zurechtfindest.
