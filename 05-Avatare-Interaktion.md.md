@@ -2,6 +2,7 @@
 title: Avatare Interaktion.md
 ---
 
+
 # :person_standing: 05 – Avatare & Interaktion
 
 > **Ziel:** Diese Seite beschreibt, wie in EOLA Avatare erstellt, angepasst und zur Interaktion im Raum genutzt werden können.  
@@ -96,8 +97,9 @@ EOLA bietet verschiedene Möglichkeiten, miteinander und mit der Umgebung zu int
 | **Kamera drehen** | Rechtsklick Mausbewegung | Blickrichtung ändern |
 | **Interagieren** | Klick | Objekte aktivieren |
 | **Menü öffnen** | ESC | Einstellungen und Avatar-Menü |
-| **Emotion Wheel öffnen** | TAB | Auswahlmenü für Gesten/Animationen |
-| **Screenshot** | F12 | Schnappschussfunktion (lokal gespeichert) |
+| **Emotion Wheel öffnen** | C | Auswahlmenü für Gesten/Animationen |
+| **Objekt Bibliothek** | B | Auswahlmenü für Objekte |
+| **Screenshot** | E | Schnappschussfunktion (lokal gespeichert) |
 
 > In zukünftigen Versionen wird zusätzlich eine vereinfachte Steuerung für mobile Geräte integriert.
 
