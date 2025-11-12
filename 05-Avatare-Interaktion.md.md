@@ -5,6 +5,7 @@ title: Avatare Interaktion.md
 
 
 
+
 # :person_standing: 05 – Avatare & Interaktion
 
 > **Ziel:** Diese Seite beschreibt, wie in EOLA Avatare erstellt, angepasst und zur Interaktion im Raum genutzt werden können.  
@@ -103,7 +104,7 @@ EOLA bietet verschiedene Möglichkeiten, miteinander und mit der Umgebung zu int
 | **Objekt Bibliothek** | `B` | Auswahlmenü für Objekte |
 | **Screenshot** | `E` | Schnappschussfunktion (lokal gespeichert) |
 
-> In zukünftigen Versionen wird zusätzlich eine vereinfachte Steuerung für mobile Geräte integriert.
+> In zukünftigen Versionen kann zusätzlich eine vereinfachte Steuerung für mobile Geräte integriert werden.
 
 ---
 
