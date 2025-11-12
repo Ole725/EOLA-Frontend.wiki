@@ -1,6 +1,7 @@
 ---
 title: Raeume und Funktionen.md
 ---
+
 # :classical_building: 04 – Räume & Funktionen
 
 > **Ziel:** Diese Seite beschreibt die in EOLA verfügbaren Räume, ihre Struktur und typischen Einsatzmöglichkeiten in der Lehre.  
@@ -10,8 +11,7 @@ title: Raeume und Funktionen.md
 
 ## :compass: Überblick
 
-EOLA besteht aus zwei zentralen Bereichen – der **Schule** und dem **Planspielraum Schulkonferenz** – sowie mehreren thematischen Lern- und Reflexionsräumen.  
-Alle Bereiche sind miteinander verknüpft und können je nach Lehrveranstaltung individuell genutzt werden.
+EOLA besteht aus zwei zentralen Bereichen – der **Schule** und dem **Planspielraum Schulkonferenz** – sowie mehreren thematischen Lern- und Reflexionsräumen.
 
 ---
 
@@ -22,19 +22,18 @@ Sie umfasst den **Schulhof** als zentralen Startpunkt und mehrere **Etagen** mit
 
 | Raum / Bereich | Beschreibung | Typischer Einsatz |
 |----------------|---------------|-------------------|
-| **Schulhof** *(Startpunkt)* | Offener Eingangsbereich, von dem alle Räume erreichbar sind. Dient als Treffpunkt und Orientierungspunkt. | Einstieg, Kennenlernen, Navigation |
-| **Erdgeschoss** | Enthält verschiedene Klassenzimmer und Bereiche für den Austausch. | Freies Erkunden, Gespräche, Einstieg in Aktivitäten |
-| **1. Etage – Museum** | Ausstellungsbereich mit Stationen zu Bildungsgeschichte und Unterrichtsentwicklung. | Erkunden, Informieren, historisches Lernen |
-| **2. Etage – EOP Expedition Praktikum** | Lernpfad mit mehreren Stationen zur Reflexion der Erfahrungen im Eignungs- und Orientierungspraktikum. | Stationenlernen, Gruppenreflexion, individuelle Bearbeitung |
-| **Aufstellungsflächen** | Flächen zur Präsentation von Ergebnissen oder Themenplakaten. | Ausstellungen, Projektpräsentationen, Abschlussreflexion |
+| **Schulhof** *(Startpunkt)* | Offener Eingangsbereich, dient als Treffpunkt und Orientierungspunkt. | Einstieg, Kennenlernen, Navigation |
+| **Erdgeschoss – Museum** | Ausstellungsbereich mit Stationen zu Bildungsgeschichte und Unterrichtsentwicklung. | Erkunden, Informieren, historisches Lernen |
+| **1. Etage – EOP Expedition Praktikum** | Lernpfad mit mehreren Stationen zur Reflexion der Erfahrungen im Eignungs- und Orientierungspraktikum. | Stationenlernen, Gruppenreflexion, individuelle Bearbeitung |
+| **2. Etage – Aufstellungsflächen** | Flächen zur Präsentation von Ergebnissen oder Themenplakaten. | Ausstellungen, Projektpräsentationen, Abschlussreflexion |
 
-> :bulb: Der Schulhof ist der Startpunkt für alle Nutzenden. Von hier aus gelangen sie über Türen oder Portale zu den weiteren Etagen.
+> :bulb: Der Schulhof ist der Startpunkt für alle Nutzenden im Raum "Schule".
 
 ---
 
 ## :museum: Museum – Geschichte der Schule
 
-Im **Museum** (1. Etage der Schule) können Studierende und Lehrende verschiedene Themen zur Geschichte der Schule entdecken.  
+Im **Museum** (1. Etage der Schule) können Studierende und Lehrende verschiedene Themen rund um das Lehramt und der Schule entdecken.  
 Hier finden sich digitale Exponate, Texttafeln und Visualisierungen, die zum Erkunden und Nachdenken anregen.
 
 **Beispiele für Inhalte:**
@@ -70,7 +69,7 @@ Hier können Lehramtsstudierende in verschiedenen **Rollen** (Lehrkräfte, Schul
 |----------------|---------------|-------------------|
 | **Einführungsbereich** | Start- und Informationszone mit Hinweisen zum Ablauf des Planspiels. | Einstieg, Rollenverteilung |
 | **Aufstellungsflächen** | Wände zur Präsentation von Gruppen- oder Rolleninformationen. | Vorbereitung, Visualisierung |
-| **Klassenräume (1–6)** | Sechs Gruppenräume, die jeweils einer Schulkonferenz-Rolle zugeordnet sind. | Gruppenarbeit, Diskussion, Vorbereitung auf Plenum |
+| **Klassenräume (1–6)** | Sechs Gruppenräume, die jeweils einem Fach zugeordnet sind. | Gruppenarbeit, Diskussion, Vorbereitung auf Plenum |
 
 > Das Planspiel wurde als Lehrveranstaltungs- und Prüfungsszenario entwickelt und zuletzt im Sommersemester 2025 durchgeführt.  
 > Konzept: **Lisa Kutsch, Alexandra Katsnelson & Jule Lorleberg**  
@@ -86,8 +85,6 @@ Hier können Lehramtsstudierende in verschiedenen **Rollen** (Lehrkräfte, Schul
 | **Avatar-Gesten** | Kurze Emotes wie Winken, Nicken oder Tanzen. |
 | **Namensanzeige** | Über jedem Avatar wird der gewählte Nutzername angezeigt. |
 
-> Sprachkommunikation läuft außerhalb von EOLA (z. B. via Zoom oder Discord).
-
 ---
 
 ## :joystick: Steuerung & Navigation
@@ -95,10 +92,10 @@ Hier können Lehramtsstudierende in verschiedenen **Rollen** (Lehrkräfte, Schul
 | Aktion | Tastatur / Maus | Beschreibung |
 |---------|------------------|--------------|
 | **Bewegen** | `W`, `A`, `S`, `D` oder Pfeiltasten | Fortbewegung |
-| **Blickrichtung ändern** | Mausbewegung | Kamera drehen |
-| **Interagieren** | `E` oder Mausklick | Objekte oder Tafeln aktivieren |
+| **Blickrichtung ändern** | Rechtsklick Mausbewegung | Kamera drehen |
+| **Interagieren** | Mausklick | Objekte oder Tafeln aktivieren |
 | **Menü öffnen / Logout** | `ESC` | Einstellungen |
-| **Sprung** | `Leertaste` | Hindernisse überqueren |
+| **Voice Audio** | `Leertaste` | Mit anderen sprechen Spacial Audio |
 
 ---
 
