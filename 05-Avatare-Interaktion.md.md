@@ -1,6 +1,7 @@
 ---
 title: Avatare Interaktion.md
 ---
+
 # :person_standing: 05 – Avatare & Interaktion
 
 > **Ziel:** Diese Seite beschreibt, wie in EOLA Avatare erstellt, angepasst und zur Interaktion im Raum genutzt werden können.  
@@ -19,8 +20,7 @@ Der Avatar ist das zentrale Bindeglied für Orientierung, Begegnung und Interakt
 
 ## :sparkles: Avatar-Erstellung mit Ready Player Me
 
-Beim ersten Start von EOLA wirst du aufgefordert, deinen Avatar zu erstellen.  
-Dies geschieht über die integrierte Anbindung an **Ready Player Me (RPM)**.
+Beim ersten Start von EOLA wirst du als erstes zur Avatar erstellen Seite geleitet.  
 
 ### :one: Schritt-für-Schritt-Anleitung
 
@@ -93,8 +93,8 @@ EOLA bietet verschiedene Möglichkeiten, miteinander und mit der Umgebung zu int
 | Aktion | Eingabe (Desktop) | Beschreibung |
 |--------|:-----------------:|--------------|
 | **Bewegen** | WASD oder Pfeiltasten | Fortbewegung im Raum |
-| **Kamera drehen** | Mausbewegung | Blickrichtung ändern |
-| **Interagieren** | E oder Klick | Objekte aktivieren |
+| **Kamera drehen** | Rechtsklick Mausbewegung | Blickrichtung ändern |
+| **Interagieren** | Klick | Objekte aktivieren |
 | **Menü öffnen** | ESC | Einstellungen und Avatar-Menü |
 | **Emotion Wheel öffnen** | TAB | Auswahlmenü für Gesten/Animationen |
 | **Screenshot** | F12 | Schnappschussfunktion (lokal gespeichert) |
