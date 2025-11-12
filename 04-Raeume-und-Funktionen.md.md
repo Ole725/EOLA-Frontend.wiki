@@ -2,6 +2,7 @@
 title: Raeume und Funktionen.md
 ---
 
+
 # :classical_building: 04 – Räume & Funktionen
 
 > **Ziel:** Diese Seite beschreibt die in EOLA verfügbaren Räume, ihre Struktur und typischen Einsatzmöglichkeiten in der Lehre.  
@@ -95,7 +96,7 @@ Hier können Lehramtsstudierende in verschiedenen **Rollen** (Lehrkräfte, Schul
 | **Blickrichtung ändern** | Rechtsklick Mausbewegung | Kamera drehen |
 | **Interagieren** | Mausklick | Objekte oder Tafeln aktivieren |
 | **Menü öffnen / Logout** | `ESC` | Einstellungen |
-| **Voice Audio** | `Leertaste` | Mit anderen sprechen Spacial Audio |
+| **Voice Audio** | `Leertaste` `M` | Mit anderen sprechen Spacial Audio |
 
 ---
 
