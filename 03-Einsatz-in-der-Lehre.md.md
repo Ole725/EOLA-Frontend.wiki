@@ -1,6 +1,7 @@
 ---
 title: Einsatz in der Lehre.md
 ---
+
 # :mortar_board: 03 – Einsatz in der Lehre
 
 > **Ziel:** Diese Seite zeigt, wie EOLA in Lehrveranstaltungen und Lernkontexten eingesetzt werden kann – mit konkreten Beispielen, Ideen und Tipps für Lehrende.  
@@ -91,9 +92,9 @@ So ergänzt EOLA bestehende Lehrformate wie Seminare, Moodle-Kurse oder Präsenz
 
 | Zeitraum | Veranstaltung | Beschreibung |
 |:--------:|---------------|--------------|
-| **Letzte 4 Semester** | *Lernbaustein „EOLA kennenlernen“ im Modul Digitale Kompetenz* | Einführung für Lehramtsstudierende – eigenständige Erkundung der Räume, erste Interaktionen, Reflexion über digitales Lehren und Lernen. |
-| **Letzte 3 Semester** | *Expedition Praktikum (EOP)* | Stationenlernen zur Reflexion schulpraktischer Erfahrungen: Studierende bewegen sich in 2er- oder 3er-Gruppen durch virtuelle Stationen mit Reflexionsaufgaben. |
-| **Letztes Semester** | *Planspiel Schulkonferenz* | Simulation einer Schulkonferenz im Rahmen eines Seminars. EOLA diente als Erweiterung des Seminarraums und förderte Perspektivübernahme und Argumentationsfähigkeit. |
+| **4 Semester** | *Lernbaustein „EOLA kennenlernen“ im Modul Digitale Kompetenz* | Einführung für Lehramtsstudierende – eigenständige Erkundung der Räume, erste Interaktionen, Reflexion über digitales Lehren und Lernen. |
+| **3 Semester** | *Expedition Praktikum (EOP)* | Stationenlernen zur Reflexion schulpraktischer Erfahrungen: Studierende bewegen sich in 2er- oder 3er-Gruppen durch virtuelle Stationen mit Reflexionsaufgaben. |
+| **1 Semester** | *Planspiel Schulkonferenz* | Simulation einer Schulkonferenz im Rahmen eines Seminars. EOLA diente als Erweiterung des Seminarraums und förderte Perspektivübernahme und Argumentationsfähigkeit. |
 
 > :bulb: Diese Beispiele zeigen, wie EOLA flexibel an unterschiedliche didaktische Kontexte angepasst werden kann – von Erkundung über Reflexion bis hin zu Simulation.
 
