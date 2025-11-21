@@ -3,6 +3,7 @@ title: Raeume und Funktionen.md
 ---
 
 
+
 # :classical_building: 04 – Räume & Funktionen
 
 > **Ziel:** Diese Seite beschreibt die in EOLA verfügbaren Räume, ihre Struktur und typischen Einsatzmöglichkeiten in der Lehre.  
@@ -12,7 +13,7 @@ title: Raeume und Funktionen.md
 
 ## :compass: Überblick
 
-EOLA besteht aus zwei zentralen Bereichen – der **Schule** und dem **Planspielraum Schulkonferenz** – sowie mehreren thematischen Lern- und Reflexionsräumen.
+EOLA besteht aus zwei zentralen Bereichen – der **Schule** und dem **Planspielraum Schulkonferenz** – sowie mehreren untergeordneten thematischen Lern- und Reflexionsräumen.
 
 ---
 
@@ -23,10 +24,10 @@ Sie umfasst den **Schulhof** als zentralen Startpunkt und mehrere **Etagen** mit
 
 | Raum / Bereich | Beschreibung | Typischer Einsatz |
 |----------------|---------------|-------------------|
-| **Schulhof** *(Startpunkt)* | Offener Eingangsbereich, dient als Treffpunkt und Orientierungspunkt. | Einstieg, Kennenlernen, Navigation |
-| **Erdgeschoss – Museum** | Ausstellungsbereich mit Stationen zu Bildungsgeschichte und Unterrichtsentwicklung. | Erkunden, Informieren, historisches Lernen |
-| **1. Etage – EOP Expedition Praktikum** | Lernpfad mit mehreren Stationen zur Reflexion der Erfahrungen im Eignungs- und Orientierungspraktikum. | Stationenlernen, Gruppenreflexion, individuelle Bearbeitung |
-| **2. Etage – Aufstellungsflächen** | Flächen zur Präsentation von Ergebnissen oder Themenplakaten. | Ausstellungen, Projektpräsentationen, Abschlussreflexion |
+| **Schulhof** *(Startpunkt)* | Offener Eingangsbereich, dient als Treffpunkt und Orientierungspunkt. | Einstieg, Orientierung, Kennenlernen, Navigation |
+| **Erdgeschoss – Museum** | Ausstellungsbereich mit Stationen zur Profession einer Lehrperson mit Impulsen zu inspirierenden Bildungspersönlichkeiten und Bildungshistorie. | Erkunden, Informieren, Austauschanlässe |
+| **1. Etage – EOP Expedition Praktikum** | Lernpfad mit mehreren Stationen zur Reflexion der Erfahrungen im Eignungs- und Orientierungspraktikum. | Stationenlernen, Gruppenreflexion, eigenständige Bearbeitung |
+| **2. Etage – Aufstellungsflächen** | Flächen zur Präsentation von Ergebnissen anhand von Themenplakaten und Avatarpositionierung. | Ausstellungen, Projektpräsentationen, Abschlussreflexion |
 
 > :bulb: Der Schulhof ist der Startpunkt für alle Nutzenden im Raum "Schule".
 
@@ -49,7 +50,7 @@ Hier finden sich digitale Exponate, Texttafeln und Visualisierungen, die zum Erk
 ## :compass: Expedition Praktikum (EOP)
 
 Die **Expedition Praktikum** ist ein virtueller Lernpfad zur Reflexion schulpraktischer Erfahrungen im Eignungs- und Orientierungspraktikum.  
-An mehreren **Stationen** bearbeiten Studierende Aufgaben, Fragen oder Impulse, einzeln oder in Kleingruppen.
+An mehreren **Stationen** bearbeiten Studierende Aufgaben, Fragen oder Impulse in Kleingruppen.
 
 | Element | Beschreibung |
 |----------|---------------|
@@ -57,7 +58,7 @@ An mehreren **Stationen** bearbeiten Studierende Aufgaben, Fragen oder Impulse, 
 | **Interaktive Tafeln** | Aktivierbare Elemente mit Texten, Bildern oder Reflexionsfragen. |
 | **Abschlussstation** | Ort für gemeinsame Auswertung und Austausch. |
 
-> Entwickelt von **Eva Parusel, Steffi Köter-Mathes und Lisa Kutsch**, gestaltet von **Christina Klöpper (CC-BY)**.
+> Entwickelt von **Eva Parusel, Stefanie Kötter-Mathes und Lisa Kutsch**, gestaltet von **Christina Klöpper (CC-BY)**.
 
 ---
 
@@ -68,9 +69,9 @@ Hier können Lehramtsstudierende in verschiedenen **Rollen** (Lehrkräfte, Schul
 
 | Raum / Bereich | Beschreibung | Typischer Einsatz |
 |----------------|---------------|-------------------|
-| **Einführungsbereich** | Start- und Informationszone mit Hinweisen zum Ablauf des Planspiels. | Einstieg, Rollenverteilung |
+| **Einführungsbereich** | Start- und Informationszone mit Hinweisen zum Ablauf des Planspiels. | Einstieg, Orientierung|
 | **Aufstellungsflächen** | Wände zur Präsentation von Gruppen- oder Rolleninformationen. | Vorbereitung, Visualisierung |
-| **Klassenräume (1–6)** | Sechs Gruppenräume, die jeweils einem Fach zugeordnet sind. | Gruppenarbeit, Diskussion, Vorbereitung auf Plenum |
+| **Klassenräume (1–6)** | Sechs Gruppenräume, die thematisch einem Fach zugeordnet sind. | Gruppenarbeit, Diskussion, Vorbereitung auf Plenum |
 
 > Das Planspiel wurde als Lehrveranstaltungs- und Prüfungsszenario entwickelt und zuletzt im Sommersemester 2025 durchgeführt.  
 > Konzept: **Lisa Kutsch, Alexandra Katsnelson & Jule Lorleberg**  
