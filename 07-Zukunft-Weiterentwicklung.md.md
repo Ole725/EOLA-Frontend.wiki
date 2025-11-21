@@ -1,6 +1,7 @@
 ---
 title: Zukunft Weiterentwicklung.md
 ---
+
 # 07 – Zukunft & Weiterentwicklung
 
 ## 🚀 Überblick
@@ -67,7 +68,7 @@ Dazu gehörten **kooperative Lehrveranstaltungen**, **Planspiele** und **praktis
 
 ### Schwerpunkte
 - Analyse der **sozialen Präsenz und Interaktion** in virtuellen Lernräumen  
-- Erprobung von **Game-Based-Learning-Ansätzen**  
+- Erprobung von **Game Umgebungen in Lehrsituationen**  
 - Untersuchung der **pädagogischen Potenziale virtueller Lehr-Settings**  
 
 Diese Erfahrungen bilden die Grundlage für weitere Forschung im Bereich **digitaler Hochschullehre** und **immersiver Lernräume**.
