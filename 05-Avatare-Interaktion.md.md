@@ -6,6 +6,7 @@ title: Avatare Interaktion.md
 
 
 
+
 # :person_standing: 05 – Avatare & Interaktion
 
 > **Ziel:** Diese Seite beschreibt, wie in EOLA Avatare erstellt, angepasst und zur Interaktion im Raum genutzt werden können.  
@@ -64,12 +65,12 @@ EOLA bietet verschiedene Möglichkeiten, miteinander und mit der Umgebung zu int
 - Über integrierten **Voice-Chat** kann direkt gesprochen werden.  
 - Dank **räumlichem 3D-Sound** verändert sich die Lautstärke je nach Entfernung zwischen Avataren.  
 - Für beste Audioqualität wird ein Headset empfohlen.  
-- Das Mikrofon kann im Menü aktiviert oder deaktiviert werden.
+- Das Mikrofon kann über gedrückt-Halten der Leertaste oder im Menü aktiviert oder deaktiviert werden.
 
 ### :speech_balloon: Text-Chat
 
 - Der **Text-Chat** befindet sich unten links im Bildschirm.  
-- Er ermöglicht schriftliche Kommunikation mit allen Anwesenden oder in Gruppen.  
+- Er ermöglicht schriftliche Kommunikation mit allen Anwesenden.  
 - Ideal für stille Phasen, technische Probleme oder ergänzende Notizen.
 
 ### :raised_hands: Emotionen & Animationen
@@ -81,12 +82,12 @@ EOLA bietet verschiedene Möglichkeiten, miteinander und mit der Umgebung zu int
 
 ### :frame_photo: Objektbibliothek
 
-- Mit der **Objektbibliothek** können vorbereitete 3D-Objekte in den Raum platziert werden.  
+- Mit der **Objektbibliothek** können vorgeladene 3D-Objekte frei in den Raum platziert werden.  
 - Die Bibliothek enthält grundlegende Elemente wie Möbel, Deko-Objekte oder Marker.  
 - Ideal für:
   - Szenengestaltung in Projekten  
   - Demonstrationen  
-  - Freies kreatives Arbeiten  
+  - Spontanes, örtlich zugewiesenens Feedback geben  
 
 > :bulb: Platzierte Objekte sind lokal sichtbar und dienen der individuellen Raumgestaltung. Eine serverseitige Synchronisierung ist in Entwicklung.
 
