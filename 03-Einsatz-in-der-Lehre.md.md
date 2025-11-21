@@ -4,6 +4,7 @@ title: Einsatz in der Lehre.md
 
 
 
+
 # :mortar_board: 03 – Einsatz in der Lehre
 
 > **Ziel:** Diese Seite zeigt, wie EOLA in Lehrveranstaltungen und Lernkontexten eingesetzt werden kann – mit konkreten Beispielen, Ideen und Tipps für Lehrende.  
@@ -51,7 +52,7 @@ So ergänzt EOLA bestehende Lehrformate wie Seminare, Moodle-Kurse oder Präsenz
 ### :two: Stationenlernen
 
 - Studierende besuchen virtuelle **Stationen** mit Reflexionsaufgaben oder Materialien.  
-- Lehrende können **Stationen** mit Instruktionen, Leitfragen und Feedbackflächen gestalten.
+- Lehrende können Stationen mit Instruktionen, Leitfragen und Feedbackflächen gestalten.
 - Studierende tauschen sich aus, halten Stimmungen und Haltungen durch Screenshots fest.  
 - Ideal für Raum und Zeit unabhängige Selbstreflexion oder Praxisphasen.
 
