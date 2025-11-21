@@ -1,6 +1,7 @@
 ---
 title: Anleitung.md
 ---
+
 # :puzzle_piece: 02 – Anleitung / Einstieg
 
 > **Ziel:** Einstieg in EOLA – Installation, Anmeldung und grundlegende Nutzung.  
@@ -70,7 +71,7 @@ Beim ersten Start erscheint das **Login-Fenster**.
 |:---|:---|
 | Bewegen | `W` / `A` / `S` / `D` oder Pfeiltasten |
 | Kamera drehen | Rechte Maustaste halten + Maus bewegen |
-| Interaktion | Linke Maustaste (wenn Hand-Symbol sichtbar) |
+| Objektinteraktion | Linke Maustaste (wenn Maus-Symbol sichtbar) |
 | Chat öffnen | `Enter` |
 | Menü öffnen / schließen | `Esc` |
 | Sprinten | `Shift` |
