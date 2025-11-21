@@ -4,6 +4,7 @@ title: Raeume und Funktionen.md
 
 
 
+
 # :classical_building: 04 – Räume & Funktionen
 
 > **Ziel:** Diese Seite beschreibt die in EOLA verfügbaren Räume, ihre Struktur und typischen Einsatzmöglichkeiten in der Lehre.  
@@ -33,7 +34,7 @@ Sie umfasst den **Schulhof** als zentralen Startpunkt und mehrere **Etagen** mit
 
 ---
 
-## :museum: Museum – Geschichte der Schule
+## :teacher: Museum – Profession einer Lehrkraft
 
 Im **Museum** (1. Etage der Schule) können Studierende und Lehrende verschiedene Themen rund um das Lehramt und der Schule entdecken.  
 Hier finden sich digitale Exponate, Texttafeln und Visualisierungen, die zum Erkunden und Nachdenken anregen.
