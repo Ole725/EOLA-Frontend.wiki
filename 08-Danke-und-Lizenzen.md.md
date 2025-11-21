@@ -1,6 +1,7 @@
 ---
 title: Danke und Lizenzen.md
 ---
+
 # 08 – Danke & Lizenzen
 
 ## 💖 Dank & Anerkennung
@@ -68,7 +69,7 @@ Sophia Gavryushina · Bernhard Wallenfels
 
 | Bereich | Beteiligte | Lizenz / Quelle |
 |----------|-------------|-----------------|
-| Inhalt & Didaktik | Eva Parusel · Steffi Köter-Mathes · Lisa Kutsch | CC-BY |
+| Inhalt & Didaktik | Eva Parusel · Stefanie Kötter-Mathes · Lisa Kutsch | CC-BY |
 | Design | Christina Klöpper | CC-BY |
 | Radio | Sophia Gavryushina | CC-BY |
 
