@@ -1,6 +1,7 @@
 ---
 title: Home
 ---
+
 # :house: EOLA – Virtueller Entdeckungsort Lehramt
 
 > **Status:** Startseite / Überblick  
@@ -12,7 +13,7 @@ title: Home
 
 **EOLA** steht für **Virtueller Entdeckungsort Lehramt**.  
 Es handelt sich um eine **3D-Multiplayer-Lernumgebung** für Lehramtsstudierende und Lehrende der Bergischen Universität Wuppertal.  
-Ziel war es, digitale Zusammenarbeit und Lehre in immersiven, interaktiven Räumen zu erproben.
+Das Tool zielt darauf ab studentischen Austausch sowie Lehrsituationen in immersiven, interaktiven Räumen zu erproben.
 
 EOLA wurde im Rahmen des Projekts **CoLaB (EhLSa Q1)** entwickelt.  
 Weitere Informationen finden sich auf der Projektseite: https://soe.uni-wuppertal.de/de/studium/eola/
