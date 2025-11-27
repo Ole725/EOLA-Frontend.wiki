@@ -1,9 +1,4 @@
 ---
-title: Raeume und Funktionen.md
----
-
-
-
 
 # :classical_building: 04 – Räume & Funktionen
 
