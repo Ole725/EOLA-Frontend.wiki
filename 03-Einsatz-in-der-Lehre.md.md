@@ -1,10 +1,4 @@
 ---
-title: Einsatz in der Lehre.md
----
-
-
-
-
 
 # :mortar_board: 03 – Einsatz in der Lehre
 
