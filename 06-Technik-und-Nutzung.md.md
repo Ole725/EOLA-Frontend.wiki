@@ -1,6 +1,4 @@
 ---
-title: Technik und Nutzung.md
----
 # ⚙️ 06 – Technik & Nutzung
 
 > **Ziel:** Dieses Kapitel beschreibt die technischen Grundlagen, die Installation und die Nutzung von **EOLA – Virtueller Entdeckungsort Lehramt**.  
