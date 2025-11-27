@@ -1,6 +1,6 @@
 ---
 
-# :puzzle_piece: 02 – Anleitung / Einstieg
+# :jigsaw: 02 – Anleitung / Einstieg
 
 > **Ziel:** Einstieg in EOLA – Installation, Anmeldung und grundlegende Nutzung.  
 > **Stand:** November 2025
