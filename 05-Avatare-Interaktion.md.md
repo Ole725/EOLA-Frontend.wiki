@@ -1,6 +1,6 @@
 ---
 
-# 🧍 person: 05 – Avatare & Interaktion
+# :standing_person: 05 – Avatare & Interaktion
 
 > **Ziel:** Diese Seite beschreibt, wie in EOLA Avatare erstellt, angepasst und zur Interaktion im Raum genutzt werden können.  
 > **Stand:** November 2025
