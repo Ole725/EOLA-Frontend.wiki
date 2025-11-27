@@ -1,6 +1,4 @@
 ---
-title: Support und Kontakt.md
----
 # 09 – Support & Kontakt
 
 ## ☎️ Überblick
