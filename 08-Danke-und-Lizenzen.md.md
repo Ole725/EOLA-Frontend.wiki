@@ -152,21 +152,6 @@ Sophia Gavryushina · Bernhard Wallenfels
 
 ---
 
-### 🪵 Texturen
-
-| Textur | Autor*in | Lizenz / Quelle |
-|----------|-----------|----------------|
-| Gras | Bernhard Wallenfels | CC0 (tbd) |
-| Beton | Bernhard Wallenfels | CC0 (tbd) |
-| Holzboden | Bernhard Wallenfels | CC0 (tbd) |
-| Steinboden | Bernhard Wallenfels | CC0 (tbd) |
-| Dunkles Holz | Bernhard Wallenfels | CC0 (tbd) |
-| Weitere Texturen | Bernhard Wallenfels | CC0 / CC-BY (tbd) |
-
-*(Hinweis: Quellen und Lizenzen der Texturen werden abschließend von Bernhard Wallenfels überprüft und nachgetragen.)*
-
----
-
 ## 🪪 Lizenz & Weitergabe
 
 EOLA steht unter der **MIT-Lizenz**.  
