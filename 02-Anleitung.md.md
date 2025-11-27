@@ -1,6 +1,4 @@
 ---
-title: Anleitung.md
----
 
 # :puzzle_piece: 02 – Anleitung / Einstieg
 
