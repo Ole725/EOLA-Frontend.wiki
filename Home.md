@@ -1,6 +1,4 @@
 ---
-title: Home
----
 
 # :house: EOLA – Virtueller Entdeckungsort Lehramt
 
