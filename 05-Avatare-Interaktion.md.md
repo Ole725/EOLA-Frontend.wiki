@@ -1,11 +1,4 @@
 ---
-title: Avatare Interaktion.md
----
-
-
-
-
-
 
 # :person_standing: 05 – Avatare & Interaktion
 
