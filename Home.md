@@ -38,7 +38,7 @@ Es soll dir helfen:
 | 02 | :jigsaw: [Anleitung / Einstieg](./02-Anleitung.md) | Installation, Login & erste Schritte |
 | 03 | :mortar_board: [Einsatz in der Lehre](./03-Einsatz-in-der-Lehre.md) | Lehrszenarien und Nutzungsmöglichkeiten |
 | 04 | :classical_building: [Räume & Funktionen](./04-Raeume-und-Funktionen.md) | Überblick über Räume, Tools & Interaktionen |
-| 05 | :person_standing: [Avatare & Interaktion](./05-Avatare-Interaktion.md) | Anpassung, Kommunikation & soziale Features |
+| 05 | :standing_person: [Avatare & Interaktion](./05-Avatare-Interaktion.md) | Anpassung, Kommunikation & soziale Features |
 | 06 | :gear: [Technik & Nutzung](./06-Technik-und-Nutzung.md) | Technische Grundlagen & Anforderungen |
 | 07 | :rocket: [Zukunft & Weiterentwicklung](./07-Zukunft-Weiterentwicklung.md) | Geplante Features & Forschungsansätze |
 | 08 | :sparkling_heart: [Danke & Lizenzen](./08-Danke-und-Lizenzen.md) | Credits, Danksagungen & verwendete Materialien |
