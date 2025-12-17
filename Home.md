@@ -35,7 +35,7 @@ Es soll dir helfen:
 | Nr. | Thema | Beschreibung |
 |:---:|-------|--------------|
 | 01 | :house: **Home** | Überblick & Einstieg in das Projekt |
-| 02 | :puzzle_piece: [Anleitung / Einstieg](./02-Anleitung.md) | Installation, Login & erste Schritte |
+| 02 | :jigsaw: [Anleitung / Einstieg](./02-Anleitung.md) | Installation, Login & erste Schritte |
 | 03 | :mortar_board: [Einsatz in der Lehre](./03-Einsatz-in-der-Lehre.md) | Lehrszenarien und Nutzungsmöglichkeiten |
 | 04 | :classical_building: [Räume & Funktionen](./04-Raeume-und-Funktionen.md) | Überblick über Räume, Tools & Interaktionen |
 | 05 | :person_standing: [Avatare & Interaktion](./05-Avatare-Interaktion.md) | Anpassung, Kommunikation & soziale Features |
